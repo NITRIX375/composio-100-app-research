@@ -1,0 +1,231 @@
+{
+  "method": {
+    "agreement": "Pass A (docs-first) vs Pass B (search-first) across all 100 apps. A reliability signal, NOT accuracy: two agents can agree and both be wrong.",
+    "accuracy": "Measured only against the human-verified gold set. This is the real number.",
+    "gold_set_is_blind": "The human filled the checklist without seeing any agent answer."
+  },
+  "inter_pass_agreement": {
+    "apps_compared": 100,
+    "fields_per_app": 8,
+    "cells_compared": 800,
+    "cells_agreed": 637,
+    "overall_agreement_rate": 0.7963,
+    "apps_fully_agreed": 25,
+    "apps_with_any_disagreement": 75,
+    "per_field": {
+      "auth_methods": {
+        "agree": 52,
+        "total": 100,
+        "agreement_rate": 0.52
+      },
+      "access.type": {
+        "agree": 78,
+        "total": 100,
+        "agreement_rate": 0.78
+      },
+      "api_surface.type": {
+        "agree": 95,
+        "total": 100,
+        "agreement_rate": 0.95
+      },
+      "api_surface.breadth": {
+        "agree": 78,
+        "total": 100,
+        "agreement_rate": 0.78
+      },
+      "api_surface.existing_mcp": {
+        "agree": 84,
+        "total": 100,
+        "agreement_rate": 0.84
+      },
+      "integration_shape": {
+        "agree": 94,
+        "total": 100,
+        "agreement_rate": 0.94
+      },
+      "buildability.verdict": {
+        "agree": 80,
+        "total": 100,
+        "agreement_rate": 0.8
+      },
+      "buildability.blocker": {
+        "agree": 76,
+        "total": 100,
+        "agreement_rate": 0.76
+      }
+    }
+  },
+  "accuracy_before_loops": {
+    "label": "pass_a",
+    "gold_apps": 8,
+    "cells_scored": 24,
+    "cells_correct": 18,
+    "accuracy": 0.75,
+    "per_field": {
+      "access.type": {
+        "correct": 6,
+        "total": 8,
+        "accuracy": 0.75
+      },
+      "api_surface.existing_mcp": {
+        "correct": 6,
+        "total": 8,
+        "accuracy": 0.75
+      },
+      "buildability.verdict": {
+        "correct": 6,
+        "total": 8,
+        "accuracy": 0.75
+      }
+    },
+    "misses": [
+      {
+        "id": 15,
+        "name": "Pylon",
+        "field": "access.type",
+        "expected_human": "admin_approval",
+        "got_pass_a": "paid_plan"
+      },
+      {
+        "id": 21,
+        "name": "Slack",
+        "field": "access.type",
+        "expected_human": "admin_approval",
+        "got_pass_a": "self_serve_free"
+      },
+      {
+        "id": 21,
+        "name": "Slack",
+        "field": "buildability.verdict",
+        "expected_human": "buildable_with_friction",
+        "got_pass_a": "buildable_today"
+      },
+      {
+        "id": 34,
+        "name": "GoHighLevel",
+        "field": "api_surface.existing_mcp",
+        "expected_human": "none",
+        "got_pass_a": "official"
+      },
+      {
+        "id": 43,
+        "name": "BigCommerce",
+        "field": "api_surface.existing_mcp",
+        "expected_human": "none",
+        "got_pass_a": "official"
+      },
+      {
+        "id": 82,
+        "name": "Plaid",
+        "field": "buildability.verdict",
+        "expected_human": "buildable_today",
+        "got_pass_a": "buildable_with_friction"
+      }
+    ]
+  },
+  "accuracy_after_loops": {
+    "label": "final",
+    "gold_apps": 8,
+    "cells_scored": 24,
+    "cells_correct": 16,
+    "accuracy": 0.6667,
+    "per_field": {
+      "access.type": {
+        "correct": 5,
+        "total": 8,
+        "accuracy": 0.625
+      },
+      "api_surface.existing_mcp": {
+        "correct": 6,
+        "total": 8,
+        "accuracy": 0.75
+      },
+      "buildability.verdict": {
+        "correct": 5,
+        "total": 8,
+        "accuracy": 0.625
+      }
+    },
+    "misses": [
+      {
+        "id": 15,
+        "name": "Pylon",
+        "field": "access.type",
+        "expected_human": "admin_approval",
+        "got_final": "paid_plan"
+      },
+      {
+        "id": 21,
+        "name": "Slack",
+        "field": "access.type",
+        "expected_human": "admin_approval",
+        "got_final": "self_serve_free"
+      },
+      {
+        "id": 21,
+        "name": "Slack",
+        "field": "buildability.verdict",
+        "expected_human": "buildable_with_friction",
+        "got_final": "buildable_today"
+      },
+      {
+        "id": 34,
+        "name": "GoHighLevel",
+        "field": "api_surface.existing_mcp",
+        "expected_human": "none",
+        "got_final": "official"
+      },
+      {
+        "id": 43,
+        "name": "BigCommerce",
+        "field": "access.type",
+        "expected_human": "self_serve_free",
+        "got_final": "self_serve_trial"
+      },
+      {
+        "id": 43,
+        "name": "BigCommerce",
+        "field": "api_surface.existing_mcp",
+        "expected_human": "none",
+        "got_final": "official"
+      },
+      {
+        "id": 43,
+        "name": "BigCommerce",
+        "field": "buildability.verdict",
+        "expected_human": "buildable_today",
+        "got_final": "buildable_with_friction"
+      },
+      {
+        "id": 82,
+        "name": "Plaid",
+        "field": "buildability.verdict",
+        "expected_human": "buildable_today",
+        "got_final": "buildable_with_friction"
+      }
+    ]
+  },
+  "accuracy_delta": -0.0833,
+  "mechanical_checks": {
+    "link_liveness": {
+      "unique_urls": 676,
+      "url_checks": 680,
+      "by_status": {
+        "blocked": 39,
+        "ok": 588,
+        "other_http": 39,
+        "dead": 7,
+        "error": 7
+      },
+      "fabrication_suspects": 7,
+      "fabrication_rate": 0.0103,
+      "rows_with_suspect_url": 7
+    },
+    "composio_catalog": {
+      "source": "public_directory_probe",
+      "toolkits_in_catalog": null,
+      "apps_covered": 52,
+      "apps_not_covered": 48
+    }
+  }
+}

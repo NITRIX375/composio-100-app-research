@@ -1,0 +1,19 @@
+{
+  "pass": "B",
+  "batch_files_found": 20,
+  "unparseable_files": [],
+  "invalid_rows": [],
+  "coherence_warnings": [
+    {
+      "id": 45,
+      "name": "Magento (Adobe Commerce)",
+      "warnings": [
+        "access=self_serve_free but blocker=paid_plan_required"
+      ]
+    }
+  ],
+  "duplicate_ids": [],
+  "rows": 100,
+  "missing_ids": [],
+  "clean_rows": 100
+}

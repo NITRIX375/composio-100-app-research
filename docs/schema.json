@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/composio-100-app-research/data/schema.json",
+  "title": "App research row",
+  "description": "One researched app. Every substantive claim must be backed by a URL in sources[]. No URL, no claim.",
+  "type": "object",
+  "required": [
+    "id", "name", "category", "one_liner", "auth_methods", "access",
+    "api_surface", "integration_shape", "buildability", "confidence", "sources"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "integer", "minimum": 1, "maximum": 100 },
+    "name": { "type": "string" },
+    "category": { "type": "string" },
+    "one_liner": {
+      "type": "string",
+      "description": "What the app does, one sentence, no marketing language."
+    },
+    "auth_methods": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": ["oauth2", "api_key", "basic", "bearer_token", "pat", "jwt",
+                 "hmac_signature", "aws_sigv4", "none", "other", "unclear"]
+      },
+      "description": "All auth methods the public API supports. pat = personal access token (user-scoped, no OAuth dance)."
+    },
+    "access": {
+      "type": "object",
+      "required": ["type", "evidence_url"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": ["self_serve_free", "self_serve_trial", "paid_plan",
+                   "admin_approval", "partner_gated", "unclear"],
+          "description": "Can a developer get working credentials themselves? self_serve_free = free tier or free dev account, no card. self_serve_trial = time-limited trial only. paid_plan = must pay. admin_approval = needs workspace/org admin to enable. partner_gated = partnership or contact-sales required."
+        },
+        "gate_reason": { "type": ["string", "null"] },
+        "evidence_url": { "type": "string", "format": "uri" }
+      }
+    },
+    "api_surface": {
+      "type": "object",
+      "required": ["type", "breadth", "existing_mcp", "evidence_url"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": ["rest", "graphql", "rest+graphql", "soap", "grpc",
+                   "sdk_only", "none_public", "unclear"]
+        },
+        "breadth": {
+          "enum": ["narrow", "moderate", "broad", "unclear"],
+          "description": "narrow = fewer than 10 endpoints/operations; moderate = 10 to 50; broad = more than 50."
+        },
+        "existing_mcp": {
+          "enum": ["official", "community", "none", "unclear"],
+          "description": "official = vendor ships/hosts an MCP server. community = credible third-party MCP server exists. none = searched, found nothing."
+        },
+        "mcp_url": { "type": ["string", "null"] },
+        "evidence_url": { "type": "string", "format": "uri" }
+      }
+    },
+    "integration_shape": {
+      "enum": ["hosted_api_toolkit", "cli_or_oss_skill", "mcp_server", "no_surface"],
+      "description": "The correct integration primitive. hosted_api_toolkit = a normal hosted SaaS API you wrap as a toolkit. cli_or_oss_skill = an OSS/CLI tool with no hosted API; the right primitive is a sandboxed command-execution skill, not an OAuth toolkit. mcp_server = the vendor's primary agent surface is an MCP server. no_surface = no programmatic surface exists at all."
+    },
+    "buildability": {
+      "type": "object",
+      "required": ["verdict", "blocker"],
+      "additionalProperties": false,
+      "properties": {
+        "verdict": {
+          "enum": ["buildable_today", "buildable_with_friction", "blocked"],
+          "description": "buildable_today = a developer could self-serve credentials and ship a toolkit now. buildable_with_friction = possible but needs paid plan, app review, or admin approval. blocked = needs partnership, has no public API, or is closed beta."
+        },
+        "blocker": {
+          "enum": ["none", "partner_gated", "paid_plan_required", "admin_approval_required",
+                   "app_review_required", "no_public_api", "private_beta_waitlist",
+                   "enterprise_only", "restricted_scope", "unclear"]
+        },
+        "blocker_detail": { "type": ["string", "null"] }
+      }
+    },
+    "confidence": {
+      "enum": ["high", "medium", "low"],
+      "description": "high = read it in official docs. medium = inferred from official docs plus one credible secondary source. low = could not find authoritative docs; answer is a best guess."
+    },
+    "notes": {
+      "type": ["string", "null"],
+      "description": "Anything surprising, contradictory, or that defeated the agent. Honesty field."
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "format": "uri" },
+      "description": "Every URL actually opened to support the claims above. Must be real URLs that were fetched, never guessed."
+    },
+
+    "composio": {
+      "type": "object",
+      "description": "Filled in mechanically by agent/enrich.py, not by the research agent.",
+      "additionalProperties": true,
+      "properties": {
+        "toolkit_exists": { "type": ["boolean", "null"] },
+        "toolkit_slug": { "type": ["string", "null"] },
+        "toolkit_url": { "type": ["string", "null"] }
+      }
+    },
+    "link_check": {
+      "type": "object",
+      "description": "Filled in mechanically by agent/enrich.py. URL liveness for sources[].",
+      "additionalProperties": true
+    },
+    "provenance": {
+      "type": "object",
+      "description": "Filled in mechanically by agent/verify.py. Which pass produced the final value, and what was adjudicated.",
+      "additionalProperties": true
+    }
+  }
+}

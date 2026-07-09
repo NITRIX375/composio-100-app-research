@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/
+data/pass_a_checked.json
+data/results_rerun.json
+data/results_ci.json
+.claude/

@@ -1,0 +1,24 @@
+{
+  "input": "data/results.json",
+  "rows": 100,
+  "links": {
+    "unique_urls": 676,
+    "url_checks": 680,
+    "by_status": {
+      "blocked": 39,
+      "ok": 588,
+      "other_http": 39,
+      "dead": 7,
+      "error": 7
+    },
+    "fabrication_suspects": 7,
+    "fabrication_rate": 0.0103,
+    "rows_with_suspect_url": 7
+  },
+  "catalog": {
+    "source": "public_directory_probe",
+    "toolkits_in_catalog": null,
+    "apps_covered": 52,
+    "apps_not_covered": 48
+  }
+}

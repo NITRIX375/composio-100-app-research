@@ -1,0 +1,11 @@
+{
+  "pass": "A",
+  "batch_files_found": 20,
+  "unparseable_files": [],
+  "invalid_rows": [],
+  "coherence_warnings": [],
+  "duplicate_ids": [],
+  "rows": 100,
+  "missing_ids": [],
+  "clean_rows": 100
+}

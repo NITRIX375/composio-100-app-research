@@ -1,0 +1,3344 @@
+{
+  "http://transcriptapi.com/docs/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://transcriptapi.com/docs/"
+  },
+  "https://ads-developers.googleblog.com/2025/10/open-source-google-ads-api-mcp-server.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://ads-developers.googleblog.com/2025/10/open-source-google-ads-api-mcp-server.html"
+  },
+  "https://ahrefs.com/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ahrefs.com/"
+  },
+  "https://aircall.io": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://aircall.io"
+  },
+  "https://aircall.io/pricing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://aircall.io/pricing/"
+  },
+  "https://airtable.com/developers": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://airtable.com/developers"
+  },
+  "https://airtable.com/developers/web/api/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://airtable.com/developers/web/api/authentication"
+  },
+  "https://airtable.com/developers/web/api/introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://airtable.com/developers/web/api/introduction"
+  },
+  "https://api-console.zoho.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://accounts.zoho.com/signin?servicename=AaaServer&context=&serviceurl=https%3A%2F%2Fapi-console.zoho.com%2F"
+  },
+  "https://api-docs.ecwid.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ecwid.com/"
+  },
+  "https://api-docs.ecwid.com/reference/access-ecwid-api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ecwid.com/"
+  },
+  "https://api-docs.ecwid.com/reference/authentication-basics": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ecwid.com/"
+  },
+  "https://api.docs.dealcloud.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://api.docs.dealcloud.com"
+  },
+  "https://api.docs.dealcloud.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://api.docs.dealcloud.com/"
+  },
+  "https://api.docs.dealcloud.com/docs": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://api.docs.dealcloud.com/docs"
+  },
+  "https://api.docs.dealcloud.com/docs/apikeys": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://api.docs.dealcloud.com/docs/apikeys"
+  },
+  "https://api.docs.dealcloud.com/docs/publications/getting_started": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://api.docs.dealcloud.com/docs/publications/getting_started"
+  },
+  "https://api.slack.com/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.slack.dev/authentication/"
+  },
+  "https://api.support.vonage.com/hc/en-us/articles/212554438-What-are-the-limitations-of-a-trial-account": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://apidocs.fan/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://apidocs.fan/"
+  },
+  "https://apidocs.waterfall.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://apidocs.waterfall.com/"
+  },
+  "https://apify.com/apify/web-scraper/api/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://apify.com/apify/web-scraper/api/mcp"
+  },
+  "https://apify.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://apify.com/pricing"
+  },
+  "https://apitracker.io/a/waterfall-to": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://apitracker.io/a/waterfall-to"
+  },
+  "https://app.gumroad.com/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://gumroad.com/api"
+  },
+  "https://attio.com/changelog/2026/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://attio.com/changelog/2026/mcp-server"
+  },
+  "https://attio.com/help/apps/other-apps/generating-an-api-key": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://attio.com/help/apps/other-apps/generating-an-api-key"
+  },
+  "https://attio.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://attio.com/pricing"
+  },
+  "https://binance-docs.github.io": {
+    "status": "dead",
+    "code": 404,
+    "note": "page does not exist"
+  },
+  "https://blog.sentry.io/yes-sentry-has-an-mcp-server-and-its-pretty-good/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://blog.sentry.io/yes-sentry-has-an-mcp-server-and-its-pretty-good/"
+  },
+  "https://blogs.intuit.com/2025/10/21/experiment-with-intuits-local-mcp-server-early-preview/": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://brightdata.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://brightdata.com"
+  },
+  "https://brightdata.com/ai/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://brightdata.com/ai/mcp-server"
+  },
+  "https://brightdata.com/pricing/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://brightdata.com/pricing/mcp-server"
+  },
+  "https://builders.ramp.com/post/ramp-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://builders.ramp.com/post/ramp-mcp"
+  },
+  "https://clay.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.clay.com/"
+  },
+  "https://clay.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.clay.com/pricing"
+  },
+  "https://close.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://close.com"
+  },
+  "https://close.com/integrations/close-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://close.com/integrations/close-mcp"
+  },
+  "https://close.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://close.com/pricing"
+  },
+  "https://close.com/pricing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://close.com/pricing"
+  },
+  "https://cloud.google.com/gemini": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://cloud.google.com/ai/gemini"
+  },
+  "https://cloud.higgsfield.ai/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://cloud.higgsfield.ai/"
+  },
+  "https://cloud.higgsfield.ai/api-keys": {
+    "status": "dead",
+    "code": 404,
+    "note": "page does not exist"
+  },
+  "https://cloud.higgsfield.ai/sign-up": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://cloud.higgsfield.ai/sign-up"
+  },
+  "https://coda.io/developers": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.superhuman.com/developers/apis/v1"
+  },
+  "https://coda.io/resources/guides/getting_started_with_coda_mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://coda.io/resources/guides/getting_started_with_coda_mcp"
+  },
+  "https://commercemarketplace.adobe.com/freento-module-mcp.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://commercemarketplace.adobe.com/freento-module-mcp.html"
+  },
+  "https://community.front.com/api-news-updates-40/the-front-mcp-server-is-here-beta-3712": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://community.front.com/api-news-updates-40/the-front-mcp-server-is-here-beta-3712"
+  },
+  "https://community.front.com/developer-discussion-39/is-anyone-working-on-creating-an-mcp-server-for-frontapp-2309": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://community.front.com/developer-discussion-39/is-anyone-working-on-creating-an-mcp-server-for-frontapp-2309"
+  },
+  "https://community.smartsheet.com/discussion/145032/can-i-use-the-api-without-a-business-plan-or-can-i-use-a-business-plan-for-a-short-while": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://community.smartsheet.com/en/discussion/145032/can-i-use-the-api-without-a-business-plan-or-can-i-use-a-business-plan-for-a-short-while"
+  },
+  "https://consensus.app/home/api/": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://core.telegram.org/bots/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://core.telegram.org/bots/api"
+  },
+  "https://dataforseo.com/help-center/how-does-your-free-unlimited-trial-work": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://dataforseo.com/help-center/how-does-your-free-unlimited-trial-work"
+  },
+  "https://dataforseo.com/help-center/how-to-authenticate-with-dataforseo-google-search-serp-api-api-key-setup-and-code-examples": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://dataforseo.com/help-center/how-to-authenticate-with-dataforseo-google-search-serp-api-api-key-setup-and-code-examples"
+  },
+  "https://dataforseo.com/model-context-protocol": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://dataforseo.com/model-context-protocol"
+  },
+  "https://dev-docs.fanbasis.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://dev-docs.fanbasis.com/login.html"
+  },
+  "https://dev.frontapp.com/docs/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://dev.frontapp.com/docs/authentication"
+  },
+  "https://dev.frontapp.com/docs/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://dev.frontapp.com/docs/mcp-server"
+  },
+  "https://dev.frontapp.com/docs/welcome": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://dev.frontapp.com/docs/welcome"
+  },
+  "https://dev.frontapp.com/reference/introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://dev.frontapp.com/reference/introduction"
+  },
+  "https://devcommunity.pipedrive.com/t/open-source-pipedrive-mcp-server-155-tools-v2-first-mit/20392": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://devcommunity.pipedrive.com/t/open-source-pipedrive-mcp-server-155-tools-v2-first-mit/20392"
+  },
+  "https://devcommunity.pipedrive.com/t/pipedrive-mcp-server/20195": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://devcommunity.pipedrive.com/t/pipedrive-mcp-server/20195"
+  },
+  "https://developer-docs.amazon.com/sp-api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer-docs.amazon/sp-api"
+  },
+  "https://developer-docs.amazon.com/sp-api/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer-docs.amazon/sp-api/"
+  },
+  "https://developer-docs.amazon.com/sp-api/docs/authorizing-selling-partner-api-applications": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer-docs.amazon/sp-api/docs/authorizing-selling-partner-api-applications"
+  },
+  "https://developer-docs.amazon.com/sp-api/docs/sp-api-registration-overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview"
+  },
+  "https://developer-docs.amazon/sp-api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer-docs.amazon/sp-api"
+  },
+  "https://developer-docs.amazon/sp-api/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer-docs.amazon/sp-api/"
+  },
+  "https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview"
+  },
+  "https://developer.adobe.com/commerce": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.adobe.com/commerce"
+  },
+  "https://developer.adobe.com/commerce/webapi/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.adobe.com/commerce/webapi/"
+  },
+  "https://developer.adobe.com/commerce/webapi/get-started/authentication/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.adobe.com/commerce/webapi/get-started/authentication/"
+  },
+  "https://developer.adobe.com/commerce/webapi/get-started/authentication/gs-authentication-token": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.adobe.com/commerce/webapi/get-started/authentication/gs-authentication-token"
+  },
+  "https://developer.adobe.com/commerce/webapi/rest/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.adobe.com/commerce/webapi/rest/"
+  },
+  "https://developer.adobe.com/commerce/webapi/rest/authentication/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.adobe.com/commerce/webapi/rest/authentication/"
+  },
+  "https://developer.aircall.io/api-references/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.aircall.io/api-references/"
+  },
+  "https://developer.aircall.io/tutorials/basic-authentication/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.aircall.io/tutorials/basic-authentication/"
+  },
+  "https://developer.atlassian.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.atlassian.com"
+  },
+  "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/"
+  },
+  "https://developer.atlassian.com/cloud/jira/platform/rest/v3/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/"
+  },
+  "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+  },
+  "https://developer.bigcommerce.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.bigcommerce.com/developer/docs/overview/quick-start"
+  },
+  "https://developer.bigcommerce.com/api-docs/partner/create-a-sandbox": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://developer.bigcommerce.com/docs/start/authentication": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://developer.bigcommerce.com/docs/start/authentication/api-accounts": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://developer.brex.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.brex.com/"
+  },
+  "https://developer.brex.com/docs/authentication/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.brex.com/guides/authentication"
+  },
+  "https://developer.brex.com/docs/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.brex.com/docs/mcp"
+  },
+  "https://developer.brex.com/docs/mcp/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.brex.com/docs/mcp"
+  },
+  "https://developer.brex.com/guides/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.brex.com/guides/authentication"
+  },
+  "https://developer.clickup.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.clickup.com/"
+  },
+  "https://developer.clickup.com/docs/apis-available-by-plan": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.clickup.com/docs/apis-available-by-plan"
+  },
+  "https://developer.clickup.com/docs/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.clickup.com/docs/authentication"
+  },
+  "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+  },
+  "https://developer.close.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.close.com/"
+  },
+  "https://developer.close.com/api/overview/api-key-authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.close.com/api/overview/api-key-authentication"
+  },
+  "https://developer.close.com/topics/authentication-oauth2/": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://developer.copper.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.copper.com/"
+  },
+  "https://developer.copper.com/introduction/authentication.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.copper.com/introduction/authentication.html"
+  },
+  "https://developer.copper.com/introduction/oauth/flow.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.copper.com/introduction/oauth/flow.html"
+  },
+  "https://developer.freshdesk.com/api/v1/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.freshdesk.com/api/v1/"
+  },
+  "https://developer.gladly.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.gladly.com/"
+  },
+  "https://developer.gladly.com/rest/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.gladly.com/rest/"
+  },
+  "https://developer.helpscout.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.helpscout.com/"
+  },
+  "https://developer.helpscout.com/docs-api/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.helpscout.com/docs-api/"
+  },
+  "https://developer.helpscout.com/mailbox-api/overview/authentication/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.helpscout.com/mailbox-api/overview/authentication/"
+  },
+  "https://developer.intuit.com/app/developer/qbo/docs/develop": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.intuit.com/app/developer/qbo/docs/develop"
+  },
+  "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/faq": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/faq"
+  },
+  "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0"
+  },
+  "https://developer.intuit.com/app/developer/qbo/docs/get-started": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.intuit.com/app/developer/qbo/docs/get-started"
+  },
+  "https://developer.linkedin.com/product-catalog/marketing/advertising-api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.linkedin.com/product-catalog/marketing/advertising-api"
+  },
+  "https://developer.monday.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.monday.com"
+  },
+  "https://developer.monday.com/api-reference/docs/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.monday.com/api-reference/docs/authentication"
+  },
+  "https://developer.monday.com/apps/docs/oauth": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.monday.com/apps/docs/oauth"
+  },
+  "https://developer.salesforce.com/blogs/2026/04/salesforce-hosted-mcp-servers-are-now-generally-available": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developer.salesforce.com/docs/apis": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_oauth_and_connected_apps.htm": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/quickstart_dev_org.htm": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developer.salesforce.com/docs/commerce": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/agentic-mcp-shopper-tools-quick-start.html": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-get-started-sandboxes.html": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/mcp-dx-intro.html": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developer.salesforce.com/docs/commerce/commerce-api/guide/commerce-api-authentication.html": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developer.salesforce.com/docs/commerce/commerce-api/overview": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/hosted-mcp-servers-overview.html": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developer.systeme.io/reference/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.systeme.io/reference/api"
+  },
+  "https://developer.vonage.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.vonage.com/en/home"
+  },
+  "https://developer.vonage.com/en/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.vonage.com/en/api"
+  },
+  "https://developer.vonage.com/en/getting-started/concepts/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.vonage.com/en/getting-started/concepts/authentication"
+  },
+  "https://developer.vonage.com/en/getting-started/overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.vonage.com/en/getting-started/overview"
+  },
+  "https://developer.vonage.com/en/mcp-server/conceptual-guides/introduction-to-vonage-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.vonage.com/en/mcp-server/conceptual-guides/introduction-to-vonage-mcp"
+  },
+  "https://developer.woocommerce.com/docs/apis/rest-api/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.woocommerce.com/docs/apis/rest-api/"
+  },
+  "https://developer.woocommerce.com/docs/apis/rest-api/authentication/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.woocommerce.com/docs/apis/rest-api/authentication/"
+  },
+  "https://developer.woocommerce.com/docs/features/mcp/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.woocommerce.com/docs/features/mcp/"
+  },
+  "https://developer.xero.com/ai": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.xero.com/ai"
+  },
+  "https://developer.xero.com/documentation/best-practices/managing-connections/connections/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.xero.com/documentation/best-practices/managing-connections/connections/"
+  },
+  "https://developer.xero.com/documentation/getting-started-guide/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.xero.com/documentation/getting-started-guide/"
+  },
+  "https://developer.xero.com/documentation/guides/oauth2/overview/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.xero.com/documentation/guides/oauth2/overview/"
+  },
+  "https://developer.xero.com/documentation/oauth2/sign-up": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/sign-up"
+  },
+  "https://developer.zendesk.com/api-reference/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.zendesk.com/api-reference/"
+  },
+  "https://developer.zendesk.com/api-reference/introduction/security-and-auth/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/"
+  },
+  "https://developer.zendesk.com/documentation/api-basics/getting-started/getting-a-trial-or-sponsored-account-for-development/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developer.zendesk.com/documentation/api-basics/getting-started/getting-a-trial-or-sponsored-account-for-development/"
+  },
+  "https://developer.zendesk.com/documentation/ticketing/getting-started/getting-your-api-token/": {
+    "status": "dead",
+    "code": 404,
+    "note": "page does not exist"
+  },
+  "https://developers.asana.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.asana.com"
+  },
+  "https://developers.asana.com/docs/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.asana.com/docs/authentication"
+  },
+  "https://developers.asana.com/docs/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.asana.com/docs/mcp-server"
+  },
+  "https://developers.asana.com/docs/personal-access-token": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.asana.com/docs/personal-access-token"
+  },
+  "https://developers.asana.com/docs/quick-start": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.asana.com/docs/quick-start"
+  },
+  "https://developers.asana.com/docs/using-asanas-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.asana.com/docs/using-asanas-mcp-server"
+  },
+  "https://developers.binance.com/docs/": {
+    "status": "ok",
+    "code": 202,
+    "final_url": "https://developers.binance.com/en/docs/"
+  },
+  "https://developers.binance.com/docs/binance-pay/authentication": {
+    "status": "ok",
+    "code": 202,
+    "final_url": "https://developers.binance.com/en/docs/products/binance-pay-merchant/authentication"
+  },
+  "https://developers.binance.com/docs/binance-spot-api-docs/rest-api": {
+    "status": "ok",
+    "code": 202,
+    "final_url": "https://developers.binance.com/en/docs/products/spot/rest-api"
+  },
+  "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+  },
+  "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+  },
+  "https://developers.cloudflare.com/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.cloudflare.com/api/"
+  },
+  "https://developers.cloudflare.com/api/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.cloudflare.com/api/"
+  },
+  "https://developers.cloudflare.com/fundamentals/api/get-started/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.cloudflare.com/fundamentals/api/get-started/"
+  },
+  "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/"
+  },
+  "https://developers.facebook.com/docs/features-reference/ads-management-standard-access/": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://developers.facebook.com/docs/marketing-api/get-started/authentication/": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://developers.facebook.com/docs/marketing-api/overview": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://developers.facebook.com/docs/marketing-api/overview/authorization": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://developers.facebook.com/docs/marketing-apis": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://developers.facebook.com/docs/threads": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://developers.facebook.com/docs/threads/get-started/": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://developers.facebook.com/docs/threads/get-started/get-access-tokens-and-permissions/": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://developers.facebook.com/docs/whatsapp": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://developers.facebook.com/docs/whatsapp/overview": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://developers.fathom.ai/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.fathom.ai/"
+  },
+  "https://developers.fathom.ai/mcp-docs": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.fathom.ai/mcp-docs"
+  },
+  "https://developers.fathom.ai/quickstart": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.fathom.ai/quickstart"
+  },
+  "https://developers.freshdesk.com/api/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.freshdesk.com/api/"
+  },
+  "https://developers.google.com/google-ads": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.google.com/google-ads"
+  },
+  "https://developers.google.com/google-ads/api/docs/access-levels": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels"
+  },
+  "https://developers.google.com/google-ads/api/docs/api-policy/access-levels": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels"
+  },
+  "https://developers.google.com/google-ads/api/docs/api-policy/developer-token": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.google.com/google-ads/api/docs/api-policy/developer-token"
+  },
+  "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server"
+  },
+  "https://developers.google.com/google-ads/api/docs/oauth/overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.google.com/google-ads/api/docs/oauth/overview"
+  },
+  "https://developers.google.com/google-ads/api/docs/start": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.google.com/google-ads/api/docs/get-started/introduction"
+  },
+  "https://developers.gorgias.com/docs/access-tokens-api-keys": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.gorgias.com/docs/access-tokens-api-keys"
+  },
+  "https://developers.gorgias.com/docs/oauth2-authentication-for-creating-apps-with-gorgias": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.gorgias.com/docs/oauth2-authentication-for-creating-apps-with-gorgias"
+  },
+  "https://developers.gorgias.com/reference/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.gorgias.com/reference/authentication"
+  },
+  "https://developers.gorgias.com/reference/introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.gorgias.com/reference/introduction"
+  },
+  "https://developers.grain.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.grain.com/"
+  },
+  "https://developers.grain.com/docs/authentication": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://developers.grain.com/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.grain.com/mcp"
+  },
+  "https://developers.hubspot.com/ai-tools/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.hubspot.com/ai-tools/mcp"
+  },
+  "https://developers.hubspot.com/docs/api/overview": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
+  },
+  "https://developers.hubspot.com/docs/apps/legacy-apps/authentication/working-with-oauth": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.hubspot.com/docs/apps/legacy-apps/authentication/working-with-oauth"
+  },
+  "https://developers.hubspot.com/docs/developer-tooling/platform/usage-guidelines": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.hubspot.com/docs/developer-tooling/platform/usage-guidelines"
+  },
+  "https://developers.hubspot.com/docs/guides/apps/authentication/intro-to-auth": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview"
+  },
+  "https://developers.hubspot.com/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.hubspot.com/ai-tools/mcp"
+  },
+  "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication"
+  },
+  "https://developers.intercom.com/docs/guides/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.intercom.com/docs/guides/mcp"
+  },
+  "https://developers.klaviyo.com/en/docs/authenticate_": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.klaviyo.com/en/docs/authenticate_"
+  },
+  "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server"
+  },
+  "https://developers.klaviyo.com/en/reference/api_overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.klaviyo.com/en/reference/api_overview"
+  },
+  "https://developers.linear.app": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://linear.app/developers"
+  },
+  "https://developers.notion.com": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://developers.notion.com/guides/mcp/get-started-with-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.notion.com/guides/mcp/get-started-with-mcp"
+  },
+  "https://developers.notion.com/guides/mcp/overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.notion.com/guides/mcp/overview"
+  },
+  "https://developers.notion.com/reference/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.notion.com/reference/authentication"
+  },
+  "https://developers.notion.com/reference/intro": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.notion.com/reference/intro"
+  },
+  "https://developers.pinterest.com/docs/api/v5/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.pinterest.com/docs/api/v5/introduction/"
+  },
+  "https://developers.pinterest.com/docs/api/v5/oauth-token/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.pinterest.com/docs/api/v5/oauth-token/"
+  },
+  "https://developers.pinterest.com/docs/getting-started/connect-app/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.pinterest.com/docs/getting-started/connect-app/"
+  },
+  "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/"
+  },
+  "https://developers.pipedrive.com/docs/api/v1": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.pipedrive.com/docs/api/v1"
+  },
+  "https://developers.pipedrive.com/docs/api/v1/Oauth": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.pipedrive.com/docs/api/v1/Oauth"
+  },
+  "https://developers.podio.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.podio.com"
+  },
+  "https://developers.podio.com/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.podio.com/authentication"
+  },
+  "https://developers.podio.com/doc": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.podio.com/doc"
+  },
+  "https://developers.podio.com/index/faq": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.podio.com/index/faq"
+  },
+  "https://developers.smartsheet.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.smartsheet.com/"
+  },
+  "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server"
+  },
+  "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication"
+  },
+  "https://developers.smartsheet.com/api/smartsheet/introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.smartsheet.com/api/smartsheet/introduction"
+  },
+  "https://developers.smartsheet.com/api/smartsheet/openapi/tokens": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.smartsheet.com/api/smartsheet/openapi/tokens"
+  },
+  "https://developers.squarespace.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.squarespace.com"
+  },
+  "https://developers.squarespace.com/commerce-apis/authentication-and-permissions": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions"
+  },
+  "https://developers.squarespace.com/commerce-apis/overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://developers.squarespace.com/commerce-apis/overview"
+  },
+  "https://devin.ai/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://devin.ai/pricing"
+  },
+  "https://discord.com/developers/docs/intro": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.discord.com/developers/intro"
+  },
+  "https://discord.com/developers/docs/reference": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.discord.com/developers/reference"
+  },
+  "https://dlthub.com/context/source/pitchbook-api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://dlthub.com/context/source/pitchbook-api"
+  },
+  "https://docs.ahrefs.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ahrefs.com/"
+  },
+  "https://docs.ahrefs.com/docs/ahrefs-connect/developers/oauth-guide": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ahrefs.com/en/ahrefs-connect/docs/oauth-guide"
+  },
+  "https://docs.ahrefs.com/en/api/docs/api-keys-creation-and-management": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ahrefs.com/en/api/docs/api-keys-creation-and-management"
+  },
+  "https://docs.ahrefs.com/en/api/docs/free-test-queries": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ahrefs.com/en/api/docs/free-test-queries"
+  },
+  "https://docs.ahrefs.com/en/api/docs/introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ahrefs.com/en/api/docs/introduction"
+  },
+  "https://docs.apify.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.apify.com/"
+  },
+  "https://docs.apify.com/platform/integrations/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.apify.com/integrations/mcp"
+  },
+  "https://docs.attio.com/": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://docs.attio.com/mcp/overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.attio.com/mcp/overview"
+  },
+  "https://docs.attio.com/rest-api/overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.attio.com/rest-api/overview"
+  },
+  "https://docs.attio.com/rest-api/tutorials/connect-an-app-through-oauth": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.attio.com/rest-api/tutorials/connect-an-app-through-oauth"
+  },
+  "https://docs.bigcommerce.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.bigcommerce.com/developer/docs/overview/quick-start"
+  },
+  "https://docs.bigcommerce.com/docs/start/authentication": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://docs.brightdata.com/api-reference/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.brightdata.com/api-reference/authentication"
+  },
+  "https://docs.brightdata.com/mcp-server/overview": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks"
+  },
+  "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview"
+  },
+  "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/set-up-licensing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/set-up-licensing"
+  },
+  "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/set-up-notebooklm": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/set-up-notebooklm"
+  },
+  "https://docs.consensus.app/docs/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.consensus.app/docs/mcp"
+  },
+  "https://docs.consensus.app/llms.txt": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.consensus.app/llms.txt"
+  },
+  "https://docs.consensus.app/reference": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.consensus.app/reference"
+  },
+  "https://docs.consensus.app/reference/v1_quick_search": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.consensus.app/reference/v1_quick_search"
+  },
+  "https://docs.datadoghq.com/account_management/api-app-keys/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.datadoghq.com/account_management/api-app-keys/"
+  },
+  "https://docs.datadoghq.com/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.datadoghq.com/api/latest/"
+  },
+  "https://docs.datadoghq.com/api/latest/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.datadoghq.com/api/latest/"
+  },
+  "https://docs.datadoghq.com/api/latest/authentication/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.datadoghq.com/api/latest/authentication/"
+  },
+  "https://docs.datadoghq.com/mcp_server/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.datadoghq.com/mcp_server/"
+  },
+  "https://docs.dataforseo.com/v3/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.dataforseo.com/v3/"
+  },
+  "https://docs.dataforseo.com/v3/auth/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.dataforseo.com/v3/auth/"
+  },
+  "https://docs.devin.ai": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://docs.devin.ai/api-reference/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.devin.ai/api-reference/authentication"
+  },
+  "https://docs.devin.ai/api-reference/getting-started/enterprise-quickstart": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.devin.ai/api-reference/getting-started/enterprise-quickstart"
+  },
+  "https://docs.devin.ai/api-reference/getting-started/teams-quickstart": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.devin.ai/api-reference/getting-started/teams-quickstart"
+  },
+  "https://docs.devin.ai/api-reference/overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.devin.ai/api-reference/overview"
+  },
+  "https://docs.devin.ai/api-reference/personal-access-tokens": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.devin.ai/api-reference/personal-access-tokens"
+  },
+  "https://docs.devin.ai/external-api/external-api": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://docs.devin.ai/work-with-devin/devin-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.devin.ai/work-with-devin/devin-mcp"
+  },
+  "https://docs.discord.com/developers/intro": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.discord.com/developers/intro"
+  },
+  "https://docs.discord.com/developers/topics/oauth2": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.discord.com/developers/topics/oauth2"
+  },
+  "https://docs.ecwid.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ecwid.com/"
+  },
+  "https://docs.ecwid.com/api-reference": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ecwid.com/api-reference"
+  },
+  "https://docs.ecwid.com/develop-apps/app-settings": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ecwid.com/develop-apps/app-settings"
+  },
+  "https://docs.firecrawl.dev/api-reference/introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.firecrawl.dev/api-reference/introduction"
+  },
+  "https://docs.firecrawl.dev/api-reference/v2-introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.firecrawl.dev/api-reference/v2-introduction"
+  },
+  "https://docs.firecrawl.dev/introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.firecrawl.dev/introduction"
+  },
+  "https://docs.github.com/en/rest": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.github.com/en/rest"
+  },
+  "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api"
+  },
+  "https://docs.github.com/rest": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.github.com/en/rest"
+  },
+  "https://docs.gorgias.com/en-US": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.gorgias.com/en-US"
+  },
+  "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546"
+  },
+  "https://docs.gorgias.com/en-US/rest-api-208286": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.gorgias.com/en-US/rest-api-208286"
+  },
+  "https://docs.grain.inc": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.grain.inc"
+  },
+  "https://docs.grain.inc/api-overview": {
+    "status": "dead",
+    "code": 404,
+    "note": "page does not exist"
+  },
+  "https://docs.mrscraper.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.mrscraper.com/docs/getting-started/overview"
+  },
+  "https://docs.mrscraper.com/docs/features/activating-api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.mrscraper.com/docs/features/activating-api"
+  },
+  "https://docs.mrscraper.com/docs/getting-started/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.mrscraper.com/docs/getting-started/mcp-server"
+  },
+  "https://docs.mrscraper.com/docs/getting-started/overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.mrscraper.com/docs/getting-started/overview"
+  },
+  "https://docs.mrscraper.com/docs/getting-started/quickstart": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.mrscraper.com/docs/getting-started/quickstart"
+  },
+  "https://docs.netlify.com/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/"
+  },
+  "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/"
+  },
+  "https://docs.nmi.com/reference/getting-started": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.nmi.com/reference/getting-started"
+  },
+  "https://docs.ramp.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ramp.com/"
+  },
+  "https://docs.ramp.com/developer-api/v1/authorization": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ramp.com/developer-api/v1/authorization"
+  },
+  "https://docs.ramp.com/llms-api.txt": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.ramp.com/llms-api.txt"
+  },
+  "https://docs.reducto.ai": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://docs.reducto.ai/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.reducto.ai/mcp-server"
+  },
+  "https://docs.reducto.ai/quickstart": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.reducto.ai/quickstart"
+  },
+  "https://docs.sentry.io/api": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://docs.sentry.io/api/auth/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.sentry.io/api/auth/"
+  },
+  "https://docs.sentry.io/api/guides/create-auth-token/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.sentry.io/api/guides/create-auth-token/"
+  },
+  "https://docs.sentry.io/pricing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.sentry.io/pricing/"
+  },
+  "https://docs.sharefile.com/en-us/podio/using-podio/general-features/podio-mcp-server.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.sharefile.com/en-us/podio/using-podio/general-features/podio-mcp-server.html"
+  },
+  "https://docs.slack.dev/ai/slack-mcp-server/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.slack.dev/ai/slack-mcp-server/"
+  },
+  "https://docs.slack.dev/authentication/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.slack.dev/authentication/"
+  },
+  "https://docs.slack.dev/authentication/installing-with-oauth/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.slack.dev/authentication/installing-with-oauth/"
+  },
+  "https://docs.snowflake.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.snowflake.com/en/"
+  },
+  "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication"
+  },
+  "https://docs.snowflake.com/en/developer-guide/sql-api/index": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.snowflake.com/en/developer-guide/sql-api/index"
+  },
+  "https://docs.snowflake.com/en/user-guide/key-pair-auth": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.snowflake.com/en/user-guide/key-pair-auth"
+  },
+  "https://docs.snowflake.com/en/user-guide/oauth-custom": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.snowflake.com/en/user-guide/oauth-custom"
+  },
+  "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp"
+  },
+  "https://docs.stripe.com/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.stripe.com/api"
+  },
+  "https://docs.stripe.com/api/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.stripe.com/api/authentication"
+  },
+  "https://docs.stripe.com/keys": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.stripe.com/keys"
+  },
+  "https://docs.stripe.com/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.stripe.com/mcp"
+  },
+  "https://docs.superhuman.com/developers/apis/v1": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.superhuman.com/developers/apis/v1"
+  },
+  "https://docs.twenty.com/developers/api-and-webhooks/api": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://docs.twenty.com/developers/extend/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.twenty.com/developers/extend/api"
+  },
+  "https://docs.twenty.com/developers/introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.twenty.com/developers/introduction"
+  },
+  "https://docs.twenty.com/developers/self-host/self-host": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.twenty.com/developers/self-host/self-host"
+  },
+  "https://docs.usepylon.com/pylon-docs/developer/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.usepylon.com/pylon-docs/developer/api"
+  },
+  "https://docs.usepylon.com/pylon-docs/developer/api/api-reference": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.usepylon.com/pylon-docs/developer/api/api-reference"
+  },
+  "https://docs.usepylon.com/pylon-docs/developer/api/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.usepylon.com/pylon-docs/developer/api/authentication"
+  },
+  "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp"
+  },
+  "https://docs.waterfall.io/v1/introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.waterfall.io/v1/introduction"
+  },
+  "https://docs.waterfall.to/waterfall-v1-1": {
+    "status": "error",
+    "code": null,
+    "note": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1129)"
+  },
+  "https://documentation.ixopay.com/adapters/paygent": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://documentation.ixopay.com/adapters/paygent"
+  },
+  "https://documenter.getpostman.com/view/5190535/TzCV1iRc": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc"
+  },
+  "https://elogic.co/blog/magento-pricing-explained/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://elogic.co/blog/magento-pricing-explained/"
+  },
+  "https://experienceleague.adobe.com/en/docs/commerce-admin/start/admin/ims/adobe-ims-integration-overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://experienceleague.adobe.com/en/docs/commerce-admin/start/admin/ims/adobe-ims-integration-overview"
+  },
+  "https://fanbasis.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.fanbasis.com/"
+  },
+  "https://fathom.ai/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.fathom.ai/"
+  },
+  "https://fathom.video": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.fathom.ai/"
+  },
+  "https://firecrawl.dev": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://firecrawl.dev/pricing": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://forum.asana.com/t/new-v2-mcp-server-now-generally-available/1122647": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://forum.asana.com/t/new-v2-mcp-server-now-generally-available/1122647"
+  },
+  "https://front.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://front.com/pricing"
+  },
+  "https://github.com/AnalyticAce/binance-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/AnalyticAce/binance-mcp-server"
+  },
+  "https://github.com/BrinsilElias/commercecloud-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/brinzl/commercecloud-mcp-server"
+  },
+  "https://github.com/Burnsedia/sherlock-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/Burnsedia/sherlock-mcp"
+  },
+  "https://github.com/DarrenZal/otter-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/DarrenZal/otter-mcp"
+  },
+  "https://github.com/Ecwid/ecwid-api-docs/blob/master/includes/_authentication.md": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/Ecwid/ecwid-api-docs/blob/master/includes/_authentication.md"
+  },
+  "https://github.com/Garoth/sendgrid-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/Garoth/sendgrid-mcp"
+  },
+  "https://github.com/PleasePrompto/notebooklm-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/PleasePrompto/notebooklm-mcp"
+  },
+  "https://github.com/Snowflake-Labs/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/Snowflake-Labs/mcp"
+  },
+  "https://github.com/TermiX-official/binance-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/TermiX-official/binance-mcp"
+  },
+  "https://github.com/ahrefs/ahrefs-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/ahrefs/ahrefs-mcp-server"
+  },
+  "https://github.com/apify/apify-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/apify/apify-mcp-server"
+  },
+  "https://github.com/atlassian/atlassian-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/atlassian/atlassian-mcp-server"
+  },
+  "https://github.com/brightdata/brightdata-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/brightdata/brightdata-mcp"
+  },
+  "https://github.com/chigwell/telegram-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/chigwell/telegram-mcp"
+  },
+  "https://github.com/clay-inc/clay-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/mesh/clay-mcp"
+  },
+  "https://github.com/cloudflare/mcp-server-cloudflare": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/cloudflare/mcp-server-cloudflare"
+  },
+  "https://github.com/danielpopamd/linkedin-ads-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/danielpopamd/linkedin-ads-mcp"
+  },
+  "https://github.com/datadog-labs/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/datadog-labs/mcp-server"
+  },
+  "https://github.com/drewburchfield/help-scout-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/drewburchfield/help-scout-mcp-server"
+  },
+  "https://github.com/effytech/freshdesk_mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/effytech/freshdesk_mcp"
+  },
+  "https://github.com/firecrawl/firecrawl-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/firecrawl/firecrawl-mcp-server"
+  },
+  "https://github.com/getsentry/sentry-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/getsentry/sentry-mcp"
+  },
+  "https://github.com/github/github-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/github/github-mcp-server"
+  },
+  "https://github.com/googleads/google-ads-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/googleads/google-ads-mcp"
+  },
+  "https://github.com/higgsfield-ai/higgsfield-client": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/higgsfield-ai/higgsfield-client"
+  },
+  "https://github.com/iPAYX-Technologies/mcp-fx-audit": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/iPAYX-Technologies/mcp-fx-audit"
+  },
+  "https://github.com/intercom/intercom-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/intercom/intercom-mcp-server"
+  },
+  "https://github.com/intuit/quickbooks-online-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/intuit/quickbooks-online-mcp-server"
+  },
+  "https://github.com/jay-trivedi/amazon_sp_mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/jay-trivedi/amazon_sp_mcp"
+  },
+  "https://github.com/jdepoix/youtube-transcript-api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/jdepoix/youtube-transcript-api"
+  },
+  "https://github.com/kesslerio/attio-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/kesslerio/attio-mcp-server"
+  },
+  "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript"
+  },
+  "https://github.com/larksuite/lark-openapi-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/larksuite/lark-openapi-mcp"
+  },
+  "https://github.com/lharries/whatsapp-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/lharries/whatsapp-mcp"
+  },
+  "https://github.com/makenotion/notion-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/makenotion/notion-mcp-server"
+  },
+  "https://github.com/mermaid-js/mermaid-cli": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/mermaid-js/mermaid-cli"
+  },
+  "https://github.com/mhenry3164/twenty-crm-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/mhenry3164/twenty-crm-mcp-server"
+  },
+  "https://github.com/mikusnuz/meta-ads-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/mikusnuz/meta-ads-mcp"
+  },
+  "https://github.com/mondaycom/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/mondaycom/mcp"
+  },
+  "https://github.com/mongodb-js/mongodb-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/mongodb-js/mongodb-mcp-server"
+  },
+  "https://github.com/neo4j/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/neo4j/mcp"
+  },
+  "https://github.com/netlify/netlify-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/netlify/netlify-mcp"
+  },
+  "https://github.com/orellazri/coda-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/orellazri/coda-mcp"
+  },
+  "https://github.com/pipeboard-co/meta-ads-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/pipeboard-co/meta-ads-mcp"
+  },
+  "https://github.com/quinnjr/threads-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/quinnjr/threads-mcp"
+  },
+  "https://github.com/rafaelstz/adobe-commerce-dev-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/rafaelstz/adobe-commerce-dev-mcp"
+  },
+  "https://github.com/ramp-public/ramp-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/ramp-public/ramp_mcp"
+  },
+  "https://github.com/ramp-public/ramp_mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/ramp-public/ramp_mcp"
+  },
+  "https://github.com/reductoai/claude-plugins": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/reductoai/claude-plugins"
+  },
+  "https://github.com/reminia/zendesk-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/reminia/zendesk-mcp-server"
+  },
+  "https://github.com/rmarescu/gumroad-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/rmarescu/gumroad-mcp"
+  },
+  "https://github.com/roomi-fields/notebooklm-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/roomi-fields/notebooklm-mcp"
+  },
+  "https://github.com/salesforcecli/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/salesforcecli/mcp"
+  },
+  "https://github.com/sherlock-project/sherlock": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/sherlock-project/sherlock"
+  },
+  "https://github.com/supabase/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/supabase/mcp"
+  },
+  "https://github.com/tgmclaughlin/harvest-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/tgmclaughlin/harvest-mcp"
+  },
+  "https://github.com/thomastx05/magento-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/thomastx05/magento-mcp"
+  },
+  "https://github.com/twentyhq/twenty/issues/12953": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/twentyhq/twenty/issues/12953"
+  },
+  "https://github.com/twilio-labs/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/twilio-labs/mcp"
+  },
+  "https://github.com/v-3/discordmcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/v-3/discordmcp"
+  },
+  "https://github.com/woocommerce/qit-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/woocommerce/qit-mcp"
+  },
+  "https://github.com/xeroapi/xero-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://github.com/xeroapi/xero-mcp-server"
+  },
+  "https://grain.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://grain.com"
+  },
+  "https://grain.com/integrations": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://grain.com/integrations"
+  },
+  "https://grain.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://grain.com/pricing"
+  },
+  "https://grain.com/release-notes": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://grain.com/release-notes"
+  },
+  "https://gumroad.com/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://gumroad.com/api"
+  },
+  "https://gumroad.com/help/article/280-create-application-api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://gumroad.com/help/article/280-create-application-api"
+  },
+  "https://harvestapp.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.getharvest.com/"
+  },
+  "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp"
+  },
+  "https://help.close.com/docs/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.close.com/docs/mcp-server"
+  },
+  "https://help.consensus.app/en/articles/10087865-subscription-plans": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://help.developer.intuit.com/s/article/New-app-assessment-process-FAQ": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.developer.intuit.com/s/article/New-app-assessment-process-FAQ"
+  },
+  "https://help.getharvest.com/api-v2/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.getharvest.com/api-v2/"
+  },
+  "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/"
+  },
+  "https://help.gladly.com/developer-tutorials/docs/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.gladly.com/developer-tutorials/docs/authentication"
+  },
+  "https://help.gladly.com/docs/generate-api-tokens-and-create-webhooks": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.gladly.com/docs/generate-api-tokens-and-create-webhooks"
+  },
+  "https://help.gladly.com/implementation/docs/get-your-api-tokens": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.gladly.com/implementation/docs/get-your-api-tokens"
+  },
+  "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-use-the-highlevel-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-use-the-highlevel-mcp-server"
+  },
+  "https://help.gohighlevel.com/support/solutions/articles/48001060529-highlevel-api-documentation": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.gohighlevel.com/support/solutions/articles/48001060529-highlevel-api-documentation"
+  },
+  "https://help.klaviyo.com/hc/en-us/articles/115005062267": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.klaviyo.com/hc/en-us/articles/115005062267"
+  },
+  "https://help.klaviyo.com/hc/en-us/articles/360050759151": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.klaviyo.com/hc/en-us/articles/360050759151"
+  },
+  "https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://help.plain.com/article/get-started-with-plain": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://help.plain.com/article/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.plain.com/article/mcp-server"
+  },
+  "https://help.plain.com/article/using-plains-api": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://help.salesforce.com/s/articleView?id=000388949&language=en_US&type=1": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.salesforce.com/s/articleView?id=000388949&language=en_US&type=1"
+  },
+  "https://help.salesforce.com/s/articleView?id=000393797&language=en_US&type=1": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.salesforce.com/s/articleView?id=000393797&language=en_US&type=1"
+  },
+  "https://help.salesforce.com/s/articleView?id=cc.b2c_account_manager_overview.htm&language=en_US&type=5": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.salesforce.com/s/articleView?id=cc.b2c_account_manager_overview.htm&language=en_US&type=5"
+  },
+  "https://help.shopify.com/en/partners/partner-program/getting-started": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io"
+  },
+  "https://help.systeme.io/article/2329-how-to-use-systeme-io-public-api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.systeme.io/article/2329-how-to-use-systeme-io-public-api"
+  },
+  "https://help.systeme.io/article/9489-how-to-use-systeme-ios-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.systeme.io/article/9489-how-to-use-systeme-ios-mcp"
+  },
+  "https://help.twilio.com/articles/360036052753-Twilio-Free-Trial-Limitations": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://help.twilio.com/articles/360036052753-Twilio-Free-Trial-Limitations"
+  },
+  "https://higgsfield.ai/cli": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://higgsfield.ai/cli"
+  },
+  "https://higgsfield.ai/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://higgsfield.ai/mcp"
+  },
+  "https://higgsfield.ai/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://higgsfield.ai/pricing"
+  },
+  "https://highlevel.stoplight.io": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://highlevel.stoplight.io"
+  },
+  "https://ipayx.ai": {
+    "status": "error",
+    "code": null,
+    "note": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)"
+  },
+  "https://ipayx.ai/developers": {
+    "status": "error",
+    "code": null,
+    "note": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)"
+  },
+  "https://ipayx.ai/docs": {
+    "status": "error",
+    "code": null,
+    "note": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)"
+  },
+  "https://ipayx.ai/docs/getting-started": {
+    "status": "error",
+    "code": null,
+    "note": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)"
+  },
+  "https://ipayx.ai/pricing": {
+    "status": "error",
+    "code": null,
+    "note": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)"
+  },
+  "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-06"
+  },
+  "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/marketing-tiers?view=li-lms-2025-11": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/marketing-tiers?view=li-lms-2025-11"
+  },
+  "https://learn.microsoft.com/linkedin/marketing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-06"
+  },
+  "https://linear.app/developers": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://linear.app/developers"
+  },
+  "https://linear.app/developers/graphql": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://linear.app/developers/graphql"
+  },
+  "https://linear.app/developers/oauth-2-0-authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://linear.app/developers/oauth-2-0-authentication"
+  },
+  "https://linear.app/docs/api-and-webhooks": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://linear.app/docs/api-and-webhooks"
+  },
+  "https://linear.app/docs/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://linear.app/docs/mcp"
+  },
+  "https://lobehub.com/mcp/shoutkol-pumble-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://lobehub.com/mcp/shoutkol-pumble-mcp-server"
+  },
+  "https://mailchimp.com/developer": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mailchimp.com/developer/"
+  },
+  "https://mailchimp.com/developer/marketing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mailchimp.com/developer/marketing/"
+  },
+  "https://mailchimp.com/developer/marketing/api/root/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mailchimp.com/developer/marketing/api/root/"
+  },
+  "https://mailchimp.com/developer/marketing/docs/fundamentals/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mailchimp.com/developer/marketing/docs/fundamentals/"
+  },
+  "https://mailchimp.com/developer/marketing/guides/quick-start/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mailchimp.com/developer/marketing/guides/quick-start/"
+  },
+  "https://mailchimp.com/developer/transactional/guides/how-to-use-mailchimps-transactional-messaging-mcp/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mailchimp.com/developer/transactional/guides/how-to-use-mailchimps-transactional-messaging-mcp/"
+  },
+  "https://mailchimp.com/help/about-api-keys/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mailchimp.com/help/about-api-keys/"
+  },
+  "https://mailchimp.com/help/mailchimp-pricing-tiers/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mailchimp.com/help/mailchimp-pricing-tiers/"
+  },
+  "https://mailchimp.com/pricing/marketing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mailchimp.com/pricing/marketing/"
+  },
+  "https://marketplace.gohighlevel.com/docs/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://marketplace.gohighlevel.com/docs/"
+  },
+  "https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/index.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/index.html"
+  },
+  "https://marketplace.gohighlevel.com/docs/other/mcp/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://marketplace.gohighlevel.com/docs/other/mcp/"
+  },
+  "https://mcp.apify.com/": {
+    "status": "blocked",
+    "code": 401,
+    "note": "exists but bot-walled"
+  },
+  "https://mcp.pipedream.com/app/squarespace": {
+    "status": "dead",
+    "code": 404,
+    "note": "page does not exist"
+  },
+  "https://mcp.sentry.dev/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mcp.sentry.dev/"
+  },
+  "https://mcpmarket.com/server/copper-crm": {
+    "status": "blocked",
+    "code": 429,
+    "note": "exists but bot-walled"
+  },
+  "https://mcpservers.org/servers/drewburchfield/help-scout-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mcpservers.org/servers/drewburchfield/help-scout-mcp-server"
+  },
+  "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit"
+  },
+  "https://medium.com/pinterest-engineering/building-an-mcp-ecosystem-at-pinterest-d881eb4c16f1": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://mermaid.js.org/config/mermaidCLI.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mermaid.js.org/config/mermaidCLI.html"
+  },
+  "https://mintlify.wiki/antiwork/gumroad/development/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://mintlify.wiki/antiwork/gumroad/development/authentication"
+  },
+  "https://mongodb.com/docs/atlas/reference/api-resources-spec/v2": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.mongodb.com/docs/atlas/reference/api-resources-spec/v2/"
+  },
+  "https://neo4j.com/docs/api": {
+    "status": "dead",
+    "code": 404,
+    "note": "page does not exist"
+  },
+  "https://neo4j.com/docs/aura/api/authentication/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://neo4j.com/docs/aura/api/authentication/"
+  },
+  "https://neo4j.com/docs/aura/api/overview/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://neo4j.com/docs/aura/api/overview/"
+  },
+  "https://neo4j.com/docs/aura/platform/api/specification/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://neo4j.com/docs/aura/platform/api/specification/"
+  },
+  "https://neo4j.com/docs/http-api/5/authentication-authorization/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://neo4j.com/docs/http-api/5/authentication-authorization/"
+  },
+  "https://neo4j.com/docs/mcp/current/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://neo4j.com/docs/mcp/current/"
+  },
+  "https://neo4j.com/docs/query-api/current/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://neo4j.com/docs/query-api/current/"
+  },
+  "https://open-api.netlify.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://open-api.netlify.com/"
+  },
+  "https://open.larksuite.com/document": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://open.larksuite.com/document"
+  },
+  "https://open.larksuite.com/document/home/index": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://open.larksuite.com/document/home/index"
+  },
+  "https://open.larksuite.com/document/home/introduction-to-custom-app-development/self-built-application-development-process": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://open.larksuite.com/document/home/introduction-to-custom-app-development/self-built-application-development-process"
+  },
+  "https://open.larksuite.com/document/server-docs/getting-started/api-access-token/app-access-token-development-guide": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://open.larksuite.com/document/server-docs/getting-started/api-access-token/app-access-token-development-guide"
+  },
+  "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction"
+  },
+  "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp"
+  },
+  "https://otter.ai/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://otter.ai/pricing"
+  },
+  "https://pipedrive.readme.io/docs/core-api-concepts-authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://pipedrive.readme.io/docs/core-api-concepts-authentication"
+  },
+  "https://pitchbook.com/": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://pitchbook.com/help/PitchBook-api": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://pitchbook.com/media/press-releases/pitchbook-announces-new-essential-mcp-integration-with-perplexity-expanding-access-to-ai-powered-verifiable-market-intelligence": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://pitchbook.com/products/direct-access-data/api": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://pitchbook.com/products/premium-connectors": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://plaid.com/core-exchange/docs/production-access/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://plaid.com/core-exchange/docs/production-access/"
+  },
+  "https://plaid.com/docs": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://plaid.com/docs/"
+  },
+  "https://plaid.com/docs/api/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://plaid.com/docs/api/"
+  },
+  "https://plaid.com/docs/launch-checklist/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://plaid.com/docs/launch-checklist/"
+  },
+  "https://plaid.com/docs/quickstart/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://plaid.com/docs/quickstart/"
+  },
+  "https://plaid.com/docs/resources/mcp/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://plaid.com/docs/resources/mcp/"
+  },
+  "https://podio.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://podio.com"
+  },
+  "https://prospeo.io/s/mrscraper-pricing-reviews-pros-and-cons": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://prospeo.io/s/mrscraper-pricing-reviews-pros-and-cons"
+  },
+  "https://prospeo.io/s/waterfall-alternatives": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://prospeo.io/s/waterfall-alternatives"
+  },
+  "https://pumble-api-keys.addons.marketplace.cake.com/api-docs/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://pumble-api-keys.addons.marketplace.cake.com/api-docs/"
+  },
+  "https://pumble.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://pumble.com"
+  },
+  "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/"
+  },
+  "https://pumble.com/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://pumble.com/mcp"
+  },
+  "https://pumble.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://pumble.com/pricing"
+  },
+  "https://pypi.org/project/youtube-transcript-api/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://pypi.org/project/youtube-transcript-api/"
+  },
+  "https://reducto.ai": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://reducto.ai"
+  },
+  "https://reducto.ai/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://reducto.ai/pricing"
+  },
+  "https://sentry.io/pricing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://sentry.io/pricing/"
+  },
+  "https://seranking.com/api.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://seranking.com/api.html"
+  },
+  "https://seranking.com/api/data/getting-started/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://seranking.com/api/data/getting-started/"
+  },
+  "https://seranking.com/api/how-to-get-api/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://seranking.com/api/how-to-get-api/"
+  },
+  "https://seranking.com/api/integrations/mcp/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://seranking.com/api/integrations/mcp/"
+  },
+  "https://seranking.com/api/project/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://seranking.com/api/project/"
+  },
+  "https://shopify.dev": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://shopify.dev/docs"
+  },
+  "https://shopify.dev/changelog/mcp-server-for-the-shopify-dev-assistant": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://shopify.dev/changelog/mcp-server-for-the-shopify-dev-assistant"
+  },
+  "https://shopify.dev/docs/api/usage/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://shopify.dev/docs/api/usage/authentication"
+  },
+  "https://shopify.dev/docs/apps/build/ai-toolkit": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://shopify.dev/docs/apps/build/ai-toolkit"
+  },
+  "https://shopify.dev/docs/apps/build/authentication-authorization": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://shopify.dev/docs/apps/build/authentication-authorization"
+  },
+  "https://shopify.dev/docs/apps/build/storefront-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://shopify.dev/docs/apps/build/storefront-mcp"
+  },
+  "https://shopify.dev/docs/apps/build/storefront-mcp/servers/storefront": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://shopify.dev/docs/apps/build/storefront-mcp/servers/storefront"
+  },
+  "https://smartsheet.redoc.ly/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://smartsheet.redoc.ly/"
+  },
+  "https://stripe.com/docs/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://docs.stripe.com/api"
+  },
+  "https://supabase.com/blog/remote-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://supabase.com/blog/remote-mcp-server"
+  },
+  "https://supabase.com/docs": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://supabase.com/docs"
+  },
+  "https://supabase.com/docs/guides/ai-tools/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://supabase.com/docs/guides/ai-tools/mcp"
+  },
+  "https://supabase.com/docs/guides/getting-started/api-keys": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://supabase.com/docs/guides/getting-started/api-keys"
+  },
+  "https://supabase.com/docs/reference/api/introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://supabase.com/docs/reference/api/introduction"
+  },
+  "https://supabase.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://supabase.com/pricing"
+  },
+  "https://support.airtable.com/docs/creating-personal-access-tokens": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.airtable.com/docs/creating-personal-access-tokens"
+  },
+  "https://support.airtable.com/docs/managing-api-call-limits-in-airtable": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.airtable.com/docs/managing-api-call-limits-in-airtable"
+  },
+  "https://support.airtable.com/docs/using-the-airtable-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.airtable.com/docs/using-the-airtable-mcp-server"
+  },
+  "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/"
+  },
+  "https://support.freshdesk.com/support/solutions/articles/50000001047-do-we-have-api-and-integration-capabilities-in-the-free-sprout-plan-": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.freshdesk.com/support/solutions/articles/50000001047-do-we-have-api-and-integration-capabilities-in-the-free-sprout-plan-"
+  },
+  "https://support.freshdesk.com/support/solutions/articles/50000010099-explore-freshdesk-free-program-freshdesk-only-": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.freshdesk.com/support/solutions/articles/50000010099-explore-freshdesk-free-program-freshdesk-only-"
+  },
+  "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-"
+  },
+  "https://support.getharvest.com/hc/en-us/articles/46293697226381-Harvest-MCP": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://support.goconsensus.com/consensus-api-documents": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.goconsensus.com/consensus-api-documents"
+  },
+  "https://support.liveagent.com/066804-LiveAgent-API": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.liveagent.com/066804-LiveAgent-API"
+  },
+  "https://support.liveagent.com/741982-API-key": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.liveagent.com/741982-API-key"
+  },
+  "https://support.liveagent.com/840770-Complete-API-reference": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.liveagent.com/840770-Complete-API-reference"
+  },
+  "https://support.monday.com/hc/en-us/articles/28588158981266-Get-started-with-monday-MCP": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://support.monday.com/hc/en-us/articles/360005144659-Does-monday-com-have-an-API": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://support.paygent.co.jp/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.paygent.co.jp/?site_domain=default"
+  },
+  "https://support.plaid.com/hc/en-us/articles/16110110883479-How-are-Sandbox-Production-Trial-plan-and-Limited-Production-different": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://support.ramp.com/accessing-the-developer-api/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.ramp.com/accessing-the-developer-api/"
+  },
+  "https://support.ramp.com/hc/en-us/articles/46681939909907-Accessing-the-Developer-API": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://support.squarespace.com/hc/en-us/articles/236297987-Squarespace-API-keys": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.squarespace.com/hc/en-us/articles/236297987-Squarespace-API-keys"
+  },
+  "https://support.usepylon.com/articles/2407390554-connecting-to-the-pylon-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://support.usepylon.com/articles/2407390554-connecting-to-the-pylon-mcp-server"
+  },
+  "https://swifteq.com/zendesk-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://swifteq.com/zendesk-mcp-server"
+  },
+  "https://systeme.io/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://systeme.io/"
+  },
+  "https://systeme.io/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://systeme.io/pricing"
+  },
+  "https://transcriptapi.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://transcriptapi.com"
+  },
+  "https://transcriptapi.com/docs": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://transcriptapi.com/docs/"
+  },
+  "https://transcriptapi.com/docs/mcp/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://transcriptapi.com/docs/mcp/"
+  },
+  "https://twenty.com/developers": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://twenty.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://twenty.com/pricing"
+  },
+  "https://university.clay.com/docs/guide-find-clay-api-key": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://university.clay.com/docs/guide-find-clay-api-key"
+  },
+  "https://university.clay.com/docs/http-api-integration-overview": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://university.clay.com/docs/http-api-integration-overview"
+  },
+  "https://university.clay.com/docs/using-clay-as-an-api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://university.clay.com/docs/using-clay-as-an-api"
+  },
+  "https://updates.gorgias.com/publications/gorgias-mcp-is-now-in-open-beta": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://updates.gorgias.com/publications/gorgias-mcp-is-now-in-open-beta"
+  },
+  "https://usepylon.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.usepylon.com/pricing"
+  },
+  "https://vercel.com/docs/agent-resources/vercel-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://vercel.com/docs/agent-resources/vercel-mcp"
+  },
+  "https://vercel.com/docs/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://vercel.com/docs/mcp"
+  },
+  "https://vercel.com/docs/rest-api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://vercel.com/docs/rest-api"
+  },
+  "https://vercel.com/docs/rest-api/authentication/create-an-auth-token": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://vercel.com/docs/rest-api/authentication/create-an-auth-token"
+  },
+  "https://viasocket.com/mcp/ecwid-by-lightspeed": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://viasocket.com/mcp/ecwid-by-lightspeed"
+  },
+  "https://waterfall.io": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.waterfall.io/"
+  },
+  "https://woocommerce.com/document/woocommerce-rest-api/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://woocommerce.com/document/woocommerce-rest-api/"
+  },
+  "https://www.atlassian.com/blog/announcements/remote-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.atlassian.com/blog/announcements/remote-mcp-server"
+  },
+  "https://www.atlassian.com/platform/remote-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.atlassian.com/platform/rovo-mcp"
+  },
+  "https://www.bigcommerce.com/blog/storefront-mcp/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.bigcommerce.com/blog/storefront-mcp/"
+  },
+  "https://www.bigcommerce.com/essentials/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.bigcommerce.com/product/"
+  },
+  "https://www.bigcommerce.com/free-trial/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.bigcommerce.com/free-trial/"
+  },
+  "https://www.bigcommerce.com/pricing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.bigcommerce.com/pricing/"
+  },
+  "https://www.binance.com/en/support/faq/how-to-create-api-360002502072": {
+    "status": "ok",
+    "code": 202,
+    "final_url": "https://www.binance.com/en/support/faq/how-to-create-api-360002502072"
+  },
+  "https://www.brex.com/journal/brex-mcp-connect-brex-to-ai-tools": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.brex.com/journal/brex-mcp-connect-brex-to-ai-tools"
+  },
+  "https://www.capterra.com/p/139967/DealCloud/pricing/": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://www.clay.com/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.clay.com/mcp"
+  },
+  "https://www.clay.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.clay.com/pricing"
+  },
+  "https://www.copper.com": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.copper.com"
+  },
+  "https://www.copper.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.copper.com/pricing"
+  },
+  "https://www.datadoghq.com/free-datadog-trial/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.datadoghq.com/free-datadog-trial/"
+  },
+  "https://www.datadoghq.com/pricing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.datadoghq.com/pricing/"
+  },
+  "https://www.emailtooltester.com/en/crm/pipedrive-review/pricing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.emailtooltester.com/en/crm/pipedrive-review/pricing/"
+  },
+  "https://www.facebook.com/business/news/meta-ads-ai-connectors": {
+    "status": "other_http",
+    "code": 400
+  },
+  "https://www.fanbasis.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.fanbasis.com/"
+  },
+  "https://www.fanbasis.com/terms": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.fanbasis.com/terms"
+  },
+  "https://www.fathom.ai/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.fathom.ai/pricing"
+  },
+  "https://www.firecrawl.dev/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.firecrawl.dev/pricing"
+  },
+  "https://www.freshworks.com/freshdesk/pricing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.freshworks.com/freshdesk/pricing/"
+  },
+  "https://www.getharvest.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.getharvest.com/pricing"
+  },
+  "https://www.gladly.ai/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.gladly.ai/"
+  },
+  "https://www.gladly.ai/pricing": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://www.gladly.com/": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://www.gladly.com/free-trial/": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://www.gohighlevel.com/post/introducing-the-mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.gohighlevel.com/post/introducing-the-mcp-server"
+  },
+  "https://www.gohighlevel.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.gohighlevel.com/pricing"
+  },
+  "https://www.gorgias.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.gorgias.com/"
+  },
+  "https://www.gorgias.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.gorgias.com/pricing"
+  },
+  "https://www.helpscout.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.helpscout.com/"
+  },
+  "https://www.helpscout.com/pricing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.helpscout.com/pricing/"
+  },
+  "https://www.intapp.com/dealcloud/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.intapp.com/dealcloud/"
+  },
+  "https://www.intercom.com/blog/introducing-model-context-protocol-fin/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.intercom.com/blog/introducing-model-context-protocol-fin/"
+  },
+  "https://www.intercom.com/help/en/articles/891-how-to-sign-up-to-intercom-and-get-a-free-trial": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.intercom.com/help/en/articles/891-how-to-start-a-free-trial-of-fin-and-intercom"
+  },
+  "https://www.intercom.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.intercom.com/pricing"
+  },
+  "https://www.ipayx.ai/": {
+    "status": "error",
+    "code": null,
+    "note": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)"
+  },
+  "https://www.klaviyo.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.klaviyo.com/uk/pricing"
+  },
+  "https://www.leadsforge.ai/blog/waterfall-io-review": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.leadsforge.ai/blog/waterfall-io-review"
+  },
+  "https://www.liveagent.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.liveagent.com/"
+  },
+  "https://www.liveagent.com/blog/liveagent-may-2026-product-update/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.liveagent.com/blog/liveagent-may-2026-product-update/"
+  },
+  "https://www.liveagent.com/free-plan/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.liveagent.com/free-plan/"
+  },
+  "https://www.liveagent.com/pricing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.liveagent.com/pricing/"
+  },
+  "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/"
+  },
+  "https://www.mongodb.com/docs/atlas/api": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://www.mongodb.com/docs/atlas/api/api-authentication/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.mongodb.com/docs/atlas/api/api-authentication/"
+  },
+  "https://www.mongodb.com/docs/atlas/configure-api-access/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.mongodb.com/docs/atlas/configure-api-access/"
+  },
+  "https://www.mongodb.com/docs/atlas/tutorial/deploy-free-tier-cluster/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.mongodb.com/docs/atlas/tutorial/deploy-free-tier-cluster/"
+  },
+  "https://www.mongodb.com/docs/mcp-server/overview/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.mongodb.com/docs/mcp-server/overview/"
+  },
+  "https://www.mongodb.com/products/tools/mcp-server": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.mongodb.com/products/tools/mcp-server"
+  },
+  "https://www.netlify.com/press/netlify-launches-official-mcp-server-setting-the-standard-for-agent-native-development/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.netlify.com/press/netlify-launches-official-mcp-server-setting-the-standard-for-agent-native-development/"
+  },
+  "https://www.nmi.com/developers/sdks-apis/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.nmi.com/developers/sdks-apis/"
+  },
+  "https://www.npmjs.com/package/@mermaid-js/mermaid-cli": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://www.paygent.co.jp/lp/payment_start.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.paygent.co.jp/lp/payment_start.html"
+  },
+  "https://www.paygent.co.jp/payment_service/connect/module_type/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.paygent.co.jp/payment_service/connect/module_type/"
+  },
+  "https://www.pipedrive.com/en/pricing": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://www.piwheels.org/project/mcp-server-reducto/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.piwheels.org/project/mcp-server-reducto/"
+  },
+  "https://www.plain.com/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.plain.com/"
+  },
+  "https://www.plain.com/changelog/plain-mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.plain.com/changelog/plain-mcp"
+  },
+  "https://www.plain.com/docs/graphql/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.plain.com/docs/graphql/authentication"
+  },
+  "https://www.plain.com/docs/graphql/introduction": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.plain.com/docs/graphql/introduction"
+  },
+  "https://www.plain.com/docs/graphql/schema": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.plain.com/docs/graphql/schema"
+  },
+  "https://www.plain.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.plain.com/pricing"
+  },
+  "https://www.podio.com/site/pricing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.progress.com/podio/pricing"
+  },
+  "https://www.progress.com/podio/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.progress.com/podio/pricing"
+  },
+  "https://www.pulsemcp.com/servers/clay": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://www.pulsemcp.com/servers/intercom": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://www.pulsemcp.com/servers/pylon": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://www.pulsemcp.com/servers/tienan92it-binance": {
+    "status": "blocked",
+    "code": 403,
+    "note": "exists but bot-walled"
+  },
+  "https://www.salesforce.com/agentforce/mcp-support/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.salesforce.com/agentforce/mcp-support/?bc=OTH"
+  },
+  "https://www.shopify.com/partners": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.shopify.com/partners"
+  },
+  "https://www.smartsheet.com/content-center/smartsheet-mcp-server-now-generally-available": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.smartsheet.com/content-center/smartsheet-mcp-server-now-generally-available"
+  },
+  "https://www.smartsheet.com/developers": {
+    "status": "other_http",
+    "code": 308
+  },
+  "https://www.snowflake.com/en/snowflake-trial/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.snowflake.com/en/snowflake-trial/"
+  },
+  "https://www.twilio.com/docs": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.twilio.com/docs"
+  },
+  "https://www.twilio.com/docs/ai/mcp": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.twilio.com/docs/ai/mcp"
+  },
+  "https://www.twilio.com/docs/iam/api": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.twilio.com/docs/iam/api"
+  },
+  "https://www.twilio.com/docs/sendgrid/api-reference": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.twilio.com/docs/sendgrid/api-reference"
+  },
+  "https://www.twilio.com/docs/sendgrid/api-reference/api-keys/create-api-keys": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.twilio.com/docs/sendgrid/api-reference/api-keys/create-api-keys"
+  },
+  "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication"
+  },
+  "https://www.twilio.com/en-us/blog/developers/community/build-a-sendgrid-mcp-server-for-ai-email-workflows": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.twilio.com/en-us/blog/developers/community/build-a-sendgrid-mcp-server-for-ai-email-workflows"
+  },
+  "https://www.twilio.com/en-us/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.twilio.com/en-us/pricing"
+  },
+  "https://www.twilio.com/en-us/products/email-api/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.twilio.com/en-us/products/email-api/pricing"
+  },
+  "https://www.usepylon.com/pricing": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.usepylon.com/pricing"
+  },
+  "https://www.waterfall.io": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.waterfall.io"
+  },
+  "https://www.waterfall.io/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.waterfall.io/"
+  },
+  "https://www.waterfall.io/pricing": {
+    "status": "dead",
+    "code": 404,
+    "note": "page does not exist"
+  },
+  "https://www.zendesk.com/blog/zendesk-insights/innovation/zendesk-ai-mcp-client/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zendesk.com/blog/zendesk-insights/innovation/zendesk-ai-mcp-client/"
+  },
+  "https://www.zendesk.com/free-trial/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zendesk.com/in/free-trial/#georedirect"
+  },
+  "https://www.zendesk.com/pricing/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zendesk.com/in/pricing/#georedirect"
+  },
+  "https://www.zoho.com/accounts/protocol/oauth-setup.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zoho.com/developer/oauth/register-app.html"
+  },
+  "https://www.zoho.com/cliq/help/platform/faq.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zoho.com/cliq/help/platform/faq.html"
+  },
+  "https://www.zoho.com/cliq/help/platform/zoho-cliq-mcp.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zoho.com/cliq/help/platform/zoho-cliq-mcp.html"
+  },
+  "https://www.zoho.com/cliq/help/restapi/v2/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zoho.com/cliq/help/restapi/v2/introduction/#overview"
+  },
+  "https://www.zoho.com/cliq/help/restapi/v3/introduction/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zoho.com/cliq/help/restapi/v3/introduction/"
+  },
+  "https://www.zoho.com/cliq/pricing.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zoho.com/cliq/pricing.html"
+  },
+  "https://www.zoho.com/crm/": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zoho.com/en-in/crm/"
+  },
+  "https://www.zoho.com/crm/developer/docs/api/v8/api-limits.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zoho.com/crm/developer/docs/api/v8/api-limits.html"
+  },
+  "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html"
+  },
+  "https://www.zoho.com/crm/developer/mcp.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zoho.com/crm/developer/mcp.html"
+  },
+  "https://www.zoho.com/crm/zohocrm-pricing.html": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.zoho.com/crm/zohocrm-pricing.html"
+  },
+  "https://zapier.com/mcp/fanbasis": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://zapier.com/mcp/fanbasis"
+  },
+  "https://zapier.com/mcp/pinterest": {
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://zapier.com/mcp/pinterest"
+  }
+}

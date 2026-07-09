@@ -1,0 +1,18 @@
+{
+  "input": "data/pass_a.json",
+  "rows": 100,
+  "links": {
+    "unique_urls": 412,
+    "url_checks": 416,
+    "by_status": {
+      "blocked": 18,
+      "ok": 359,
+      "other_http": 29,
+      "dead": 5,
+      "error": 5
+    },
+    "fabrication_suspects": 5,
+    "fabrication_rate": 0.012,
+    "rows_with_suspect_url": 5
+  }
+}

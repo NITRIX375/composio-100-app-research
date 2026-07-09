@@ -1,0 +1,52 @@
+# Composio 100-app research set
+
+> Agent-driven research across 100 SaaS apps, capturing for each: auth method, whether a developer
+> can self-serve API credentials or is partner-gated, public API surface and breadth, whether an MCP
+> server already exists, the correct integration primitive, and a buildability verdict — every claim
+> backed by an evidence URL that has been HTTP-checked.
+
+Produced for Composio's AI Product Ops take-home. The point of the work is not the 100 rows but
+three things: the coverage gap against Composio's existing toolkit catalog, a ranked recommendation
+of what to build next, and an accuracy number that was measured against human-verified ground truth
+rather than asserted.
+
+## Key concepts
+
+- **Agreement is not accuracy.** Two independent research passes (docs-first and search-first) are
+  compared across all 100 apps. Their agreement rate is a reliability signal. Accuracy is measured
+  only against a blind, human-verified gold set. The two are reported separately and never conflated.
+- **No URL, no claim.** Every row carries `sources[]`. Every cited URL is issued a real HTTP request.
+  Only 404/410 and DNS failures count as fabricated citations; a 401/403 bot-wall does not.
+- **`integration_shape`** records the correct integration primitive: `hosted_api_toolkit`,
+  `cli_or_oss_skill`, `mcp_server`, or `no_surface`. Not every app is an OAuth toolkit — several in
+  this set are open-source CLIs with no hosted API.
+
+## Data
+
+- [results.json](results.json): the dataset — 100 rows, one per app. Authoritative.
+- [patterns.json](patterns.json): computed clusters, coverage gap, ranked next-toolkit list.
+- [verification.json](verification.json): accuracy before and after the verification loops, measured
+  against the human gold set; inter-pass agreement; link-liveness results.
+- [schema.json](schema.json): the row contract — JSON Schema with all controlled vocabularies and the
+  stated thresholds (e.g. API breadth: narrow <10 endpoints, moderate 10-50, broad >50).
+- [apps.json](apps.json): the seed list of 100 apps as given in the assignment.
+
+The rendered case study also embeds the full dataset inline as
+`<script type="application/json" id="dataset">`, so it can be consumed without scraping the HTML.
+
+## Code
+
+- `agent/schema.py`: controlled vocabularies, row validation, internal-coherence checks.
+- `agent/llm.py`: schema-constrained extraction (structured outputs, so off-enum values are impossible).
+- `agent/backends/composio_backend.py`: retrieval via Composio's SDK and its COMPOSIO_SEARCH toolkit.
+- `agent/backends/direct_backend.py`: retrieval via Anthropic's server-side web_search / web_fetch.
+- `agent/enrich.py`: link liveness + Composio catalog cross-reference. Deterministic, no LLM.
+- `agent/verify.py`: pass diffing, adjudication merge, gold-set scoring.
+- `agent/analyze.py`: cluster computation and the next-toolkit scoring function.
+- `workflow/research_workflow.js`: the parallel fan-out that produced the submitted dataset.
+
+## Honesty
+
+Apps the agent could not resolve are marked `confidence: low` with a note explaining what could not be
+found; they are listed on the page rather than hidden. Disagreements that adjudication failed to settle
+keep Pass A's answer, are flagged contested, and have their confidence downgraded. See ARCHITECTURE.md.

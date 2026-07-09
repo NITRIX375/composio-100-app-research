@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Salesforce",
+    "access.type": "self_serve_free",
+    "buildability.verdict": "buildable_today",
+    "api_surface.existing_mcp": "official"
+  },
+  {
+    "id": 15,
+    "name": "Pylon",
+    "access.type": "admin_approval",
+    "buildability.verdict": "buildable_with_friction",
+    "api_surface.existing_mcp": "official"
+  },
+  {
+    "id": 21,
+    "name": "Slack",
+    "access.type": "admin_approval",
+    "buildability.verdict": "buildable_with_friction",
+    "api_surface.existing_mcp": "official"
+  },
+  {
+    "id": 34,
+    "name": "GoHighLevel",
+    "access.type": "self_serve_trial",
+    "buildability.verdict": "buildable_with_friction",
+    "api_surface.existing_mcp": "none"
+  },
+  {
+    "id": 43,
+    "name": "BigCommerce",
+    "access.type": "self_serve_free",
+    "buildability.verdict": "buildable_today",
+    "api_surface.existing_mcp": "none"
+  },
+  {
+    "id": 61,
+    "name": "GitHub",
+    "access.type": "self_serve_free",
+    "buildability.verdict": "buildable_today",
+    "api_surface.existing_mcp": "official"
+  },
+  {
+    "id": 65,
+    "name": "Supabase",
+    "access.type": "self_serve_free",
+    "buildability.verdict": "buildable_today",
+    "api_surface.existing_mcp": "official"
+  },
+  {
+    "id": 82,
+    "name": "Plaid",
+    "access.type": "self_serve_free",
+    "buildability.verdict": "buildable_today",
+    "api_surface.existing_mcp": "official"
+  }
+]

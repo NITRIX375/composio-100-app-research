@@ -1,0 +1,10 @@
+{
+  "input": "data/pass_a.json",
+  "rows": 100,
+  "catalog": {
+    "source": "public_directory_probe",
+    "toolkits_in_catalog": null,
+    "apps_covered": 52,
+    "apps_not_covered": 48
+  }
+}

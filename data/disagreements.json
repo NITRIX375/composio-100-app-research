@@ -1,0 +1,2863 @@
+{
+  "summary": {
+    "apps_compared": 100,
+    "fields_per_app": 8,
+    "cells_compared": 800,
+    "cells_agreed": 637,
+    "overall_agreement_rate": 0.7963,
+    "apps_fully_agreed": 25,
+    "apps_with_any_disagreement": 75,
+    "per_field": {
+      "auth_methods": {
+        "agree": 52,
+        "total": 100,
+        "agreement_rate": 0.52
+      },
+      "access.type": {
+        "agree": 78,
+        "total": 100,
+        "agreement_rate": 0.78
+      },
+      "api_surface.type": {
+        "agree": 95,
+        "total": 100,
+        "agreement_rate": 0.95
+      },
+      "api_surface.breadth": {
+        "agree": 78,
+        "total": 100,
+        "agreement_rate": 0.78
+      },
+      "api_surface.existing_mcp": {
+        "agree": 84,
+        "total": 100,
+        "agreement_rate": 0.84
+      },
+      "integration_shape": {
+        "agree": 94,
+        "total": 100,
+        "agreement_rate": 0.94
+      },
+      "buildability.verdict": {
+        "agree": 80,
+        "total": 100,
+        "agreement_rate": 0.8
+      },
+      "buildability.blocker": {
+        "agree": 76,
+        "total": 100,
+        "agreement_rate": 0.76
+      }
+    }
+  },
+  "disagreements": [
+    {
+      "id": 1,
+      "name": "Salesforce",
+      "category": "CRM and Sales",
+      "conflicts": [
+        {
+          "field": "api_surface.type",
+          "pass_a": "rest+graphql",
+          "pass_b": "rest",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developer.salesforce.com/docs/apis",
+        "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/quickstart_dev_org.htm",
+        "https://developer.salesforce.com/blogs/2026/04/salesforce-hosted-mcp-servers-are-now-generally-available",
+        "https://github.com/salesforcecli/mcp"
+      ],
+      "pass_b_sources": [
+        "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/quickstart_dev_org.htm",
+        "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_oauth_and_connected_apps.htm",
+        "https://developer.salesforce.com/blogs/2026/04/salesforce-hosted-mcp-servers-are-now-generally-available",
+        "https://www.salesforce.com/agentforce/mcp-support/"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 2,
+      "name": "HubSpot",
+      "category": "CRM and Sales",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "bearer_token",
+            "oauth2"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developers.hubspot.com/docs/api/overview",
+        "https://developers.hubspot.com/docs/guides/apps/authentication/intro-to-auth",
+        "https://developers.hubspot.com/mcp",
+        "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
+      ],
+      "pass_b_sources": [
+        "https://developers.hubspot.com/docs/apps/legacy-apps/authentication/working-with-oauth",
+        "https://developers.hubspot.com/docs/developer-tooling/platform/usage-guidelines",
+        "https://developers.hubspot.com/ai-tools/mcp",
+        "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 3,
+      "name": "Pipedrive",
+      "category": "CRM and Sales",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_free",
+          "pass_b": "self_serve_trial",
+          "high_value": true
+        },
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "community",
+          "pass_b": "unclear",
+          "high_value": false
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_today",
+          "pass_b": "buildable_with_friction",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "none",
+          "pass_b": "paid_plan_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developers.pipedrive.com/docs/api/v1",
+        "https://devcommunity.pipedrive.com/t/pipedrive-mcp-server/20195",
+        "https://devcommunity.pipedrive.com/t/open-source-pipedrive-mcp-server-155-tools-v2-first-mit/20392"
+      ],
+      "pass_b_sources": [
+        "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+        "https://developers.pipedrive.com/docs/api/v1/Oauth",
+        "https://www.pipedrive.com/en/pricing",
+        "https://www.emailtooltester.com/en/crm/pipedrive-review/pricing/"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 5,
+      "name": "Twenty",
+      "category": "CRM and Sales",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "bearer_token",
+            "oauth2"
+          ],
+          "pass_b": [
+            "api_key",
+            "bearer_token"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "broad",
+          "pass_b": "moderate",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://twenty.com/developers",
+        "https://docs.twenty.com/developers/introduction",
+        "https://docs.twenty.com/developers/api-and-webhooks/api",
+        "https://twenty.com/pricing"
+      ],
+      "pass_b_sources": [
+        "https://docs.twenty.com/developers/extend/api",
+        "https://twenty.com/pricing",
+        "https://docs.twenty.com/developers/self-host/self-host",
+        "https://github.com/mhenry3164/twenty-crm-mcp-server"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 8,
+      "name": "Close",
+      "category": "CRM and Sales",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "oauth2"
+          ],
+          "pass_b": [
+            "api_key",
+            "basic",
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_today",
+          "pass_b": "buildable_with_friction",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "none",
+          "pass_b": "paid_plan_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://close.com",
+        "https://developer.close.com/",
+        "https://close.com/pricing/"
+      ],
+      "pass_b_sources": [
+        "https://developer.close.com/",
+        "https://developer.close.com/api/overview/api-key-authentication",
+        "https://developer.close.com/topics/authentication-oauth2/",
+        "https://close.com/pricing"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 9,
+      "name": "Copper",
+      "category": "CRM and Sales",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_trial",
+          "pass_b": "paid_plan",
+          "high_value": true
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_today",
+          "pass_b": "buildable_with_friction",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "none",
+          "pass_b": "paid_plan_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://www.copper.com",
+        "https://developer.copper.com/",
+        "https://www.copper.com/pricing"
+      ],
+      "pass_b_sources": [
+        "https://developer.copper.com/introduction/authentication.html",
+        "https://developer.copper.com/introduction/oauth/flow.html",
+        "https://www.copper.com/pricing",
+        "https://mcpmarket.com/server/copper-crm"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 10,
+      "name": "DealCloud",
+      "category": "CRM and Sales",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "bearer_token"
+          ],
+          "pass_b": [
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "official",
+          "pass_b": "none",
+          "high_value": false
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "partner_gated",
+          "pass_b": "enterprise_only",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://api.docs.dealcloud.com",
+        "https://api.docs.dealcloud.com/docs/apikeys",
+        "https://www.intapp.com/dealcloud/"
+      ],
+      "pass_b_sources": [
+        "https://api.docs.dealcloud.com/",
+        "https://api.docs.dealcloud.com/docs",
+        "https://api.docs.dealcloud.com/docs/publications/getting_started",
+        "https://www.capterra.com/p/139967/DealCloud/pricing/"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 11,
+      "name": "Zendesk",
+      "category": "Support and Helpdesk",
+      "conflicts": [
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_with_friction",
+          "pass_b": "buildable_today",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "paid_plan_required",
+          "pass_b": "none",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developer.zendesk.com/api-reference/",
+        "https://developer.zendesk.com/documentation/ticketing/getting-started/getting-your-api-token/",
+        "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+        "https://github.com/reminia/zendesk-mcp-server"
+      ],
+      "pass_b_sources": [
+        "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+        "https://developer.zendesk.com/documentation/api-basics/getting-started/getting-a-trial-or-sponsored-account-for-development/",
+        "https://www.zendesk.com/pricing/"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 12,
+      "name": "Intercom",
+      "category": "Support and Helpdesk",
+      "conflicts": [
+        {
+          "field": "integration_shape",
+          "pass_a": "mcp_server",
+          "pass_b": "hosted_api_toolkit",
+          "high_value": true
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_with_friction",
+          "pass_b": "buildable_today",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "paid_plan_required",
+          "pass_b": "none",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+        "https://developers.intercom.com/docs/guides/mcp",
+        "https://www.pulsemcp.com/servers/intercom",
+        "https://github.com/intercom/intercom-mcp-server"
+      ],
+      "pass_b_sources": [
+        "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+        "https://developers.intercom.com/docs/guides/mcp",
+        "https://www.intercom.com/pricing"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 13,
+      "name": "Freshdesk",
+      "category": "Support and Helpdesk",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_free",
+          "pass_b": "paid_plan",
+          "high_value": true
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_today",
+          "pass_b": "buildable_with_friction",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "none",
+          "pass_b": "paid_plan_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developers.freshdesk.com/api/",
+        "https://github.com/effytech/freshdesk_mcp",
+        "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-",
+        "https://support.freshdesk.com/support/solutions/articles/50000010099-explore-freshdesk-free-program-freshdesk-only-"
+      ],
+      "pass_b_sources": [
+        "https://developer.freshdesk.com/api/v1/",
+        "https://support.freshdesk.com/support/solutions/articles/50000001047-do-we-have-api-and-integration-capabilities-in-the-free-sprout-plan-",
+        "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 14,
+      "name": "Front",
+      "category": "Support and Helpdesk",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "oauth2"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_free",
+          "pass_b": "self_serve_trial",
+          "high_value": true
+        }
+      ],
+      "pass_a_sources": [
+        "https://dev.frontapp.com/docs/welcome",
+        "https://dev.frontapp.com/docs/mcp-server",
+        "https://community.front.com/api-news-updates-40/the-front-mcp-server-is-here-beta-3712",
+        "https://community.front.com/developer-discussion-39/is-anyone-working-on-creating-an-mcp-server-for-frontapp-2309"
+      ],
+      "pass_b_sources": [
+        "https://dev.frontapp.com/docs/authentication",
+        "https://dev.frontapp.com/docs/mcp-server",
+        "https://dev.frontapp.com/reference/introduction",
+        "https://front.com/pricing"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 15,
+      "name": "Pylon",
+      "category": "Support and Helpdesk",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "pass_b": [
+            "api_key",
+            "bearer_token"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "broad",
+          "pass_b": "moderate",
+          "high_value": false
+        },
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "official",
+          "pass_b": "unclear",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://docs.usepylon.com/pylon-docs/developer/api",
+        "https://docs.usepylon.com/pylon-docs/developer/api/authentication",
+        "https://docs.usepylon.com/pylon-docs/developer/api/api-reference",
+        "https://usepylon.com/pricing"
+      ],
+      "pass_b_sources": [
+        "https://docs.usepylon.com/pylon-docs/developer/api/api-reference",
+        "https://docs.usepylon.com/pylon-docs/developer/api/authentication",
+        "https://www.usepylon.com/pricing"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 16,
+      "name": "LiveAgent",
+      "category": "Support and Helpdesk",
+      "conflicts": [
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "none",
+          "pass_b": "official",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://www.liveagent.com/",
+        "https://support.liveagent.com/840770-Complete-API-reference",
+        "https://support.liveagent.com/741982-API-key",
+        "https://www.liveagent.com/pricing/"
+      ],
+      "pass_b_sources": [
+        "https://support.liveagent.com/066804-LiveAgent-API",
+        "https://support.liveagent.com/840770-Complete-API-reference",
+        "https://www.liveagent.com/free-plan/",
+        "https://www.liveagent.com/blog/liveagent-may-2026-product-update/"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 17,
+      "name": "Plain",
+      "category": "Support and Helpdesk",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "bearer_token"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "moderate",
+          "pass_b": "broad",
+          "high_value": false
+        },
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "none",
+          "pass_b": "official",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://www.plain.com/",
+        "https://www.plain.com/docs/graphql/introduction",
+        "https://www.plain.com/pricing",
+        "https://help.plain.com/article/get-started-with-plain"
+      ],
+      "pass_b_sources": [
+        "https://www.plain.com/docs/graphql/authentication",
+        "https://www.plain.com/docs/graphql/schema",
+        "https://www.plain.com/pricing",
+        "https://help.plain.com/article/mcp-server"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 18,
+      "name": "Help Scout",
+      "category": "Support and Helpdesk",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "oauth2"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "moderate",
+          "pass_b": "broad",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://www.helpscout.com/",
+        "https://developer.helpscout.com/",
+        "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+        "https://www.helpscout.com/pricing/"
+      ],
+      "pass_b_sources": [
+        "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+        "https://developer.helpscout.com/docs-api/",
+        "https://www.helpscout.com/pricing/",
+        "https://github.com/drewburchfield/help-scout-mcp-server"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 19,
+      "name": "Gorgias",
+      "category": "Support and Helpdesk",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "basic",
+            "oauth2"
+          ],
+          "pass_b": [
+            "api_key",
+            "basic",
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_today",
+          "pass_b": "buildable_with_friction",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "none",
+          "pass_b": "paid_plan_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://www.gorgias.com/",
+        "https://docs.gorgias.com/en-US",
+        "https://developers.gorgias.com/reference/introduction",
+        "https://developers.gorgias.com/reference/authentication"
+      ],
+      "pass_b_sources": [
+        "https://developers.gorgias.com/docs/access-tokens-api-keys",
+        "https://developers.gorgias.com/docs/oauth2-authentication-for-creating-apps-with-gorgias",
+        "https://developers.gorgias.com/reference/introduction",
+        "https://www.gorgias.com/pricing"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 20,
+      "name": "Gladly",
+      "category": "Support and Helpdesk",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "basic",
+            "jwt"
+          ],
+          "pass_b": [
+            "basic"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "access.type",
+          "pass_a": "partner_gated",
+          "pass_b": "admin_approval",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "partner_gated",
+          "pass_b": "enterprise_only",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://www.gladly.com/",
+        "https://www.gladly.ai/",
+        "https://developer.gladly.com/",
+        "https://developer.gladly.com/rest/"
+      ],
+      "pass_b_sources": [
+        "https://developer.gladly.com/rest/",
+        "https://help.gladly.com/implementation/docs/get-your-api-tokens",
+        "https://help.gladly.com/developer-tutorials/docs/authentication",
+        "https://www.gladly.com/free-trial/"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 22,
+      "name": "Twilio",
+      "category": "Communications and Messaging",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_free",
+          "pass_b": "self_serve_trial",
+          "high_value": true
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_today",
+          "pass_b": "buildable_with_friction",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "none",
+          "pass_b": "paid_plan_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://www.twilio.com/docs/iam/api",
+        "https://www.twilio.com/en-us/pricing",
+        "https://www.twilio.com/docs/ai/mcp",
+        "https://github.com/twilio-labs/mcp"
+      ],
+      "pass_b_sources": [
+        "https://www.twilio.com/docs",
+        "https://help.twilio.com/articles/360036052753-Twilio-Free-Trial-Limitations",
+        "https://www.twilio.com/docs/ai/mcp",
+        "https://github.com/twilio-labs/mcp"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 25,
+      "name": "Pumble",
+      "category": "Communications and Messaging",
+      "conflicts": [
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "official",
+          "pass_b": "community",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://pumble.com",
+        "https://pumble.com/mcp",
+        "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/"
+      ],
+      "pass_b_sources": [
+        "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+        "https://pumble.com/pricing",
+        "https://pumble-api-keys.addons.marketplace.cake.com/api-docs/",
+        "https://lobehub.com/mcp/shoutkol-pumble-mcp-server"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 26,
+      "name": "Discord",
+      "category": "Communications and Messaging",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2",
+            "other"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://discord.com/developers/docs/intro",
+        "https://docs.discord.com/developers/intro",
+        "https://docs.discord.com/developers/topics/oauth2"
+      ],
+      "pass_b_sources": [
+        "https://discord.com/developers/docs/reference",
+        "https://github.com/v-3/discordmcp"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 27,
+      "name": "Telegram",
+      "category": "Communications and Messaging",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key"
+          ],
+          "pass_b": [
+            "api_key",
+            "other"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://core.telegram.org/bots/api"
+      ],
+      "pass_b_sources": [
+        "https://core.telegram.org/bots/api",
+        "https://github.com/chigwell/telegram-mcp"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 28,
+      "name": "WhatsApp Business",
+      "category": "Communications and Messaging",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_free",
+          "pass_b": "admin_approval",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "app_review_required",
+          "pass_b": "admin_approval_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developers.facebook.com/docs/whatsapp",
+        "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+        "https://developers.facebook.com/docs/whatsapp/overview"
+      ],
+      "pass_b_sources": [
+        "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started",
+        "https://github.com/lharries/whatsapp-mcp"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 29,
+      "name": "Aircall",
+      "category": "Communications and Messaging",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_trial",
+          "pass_b": "paid_plan",
+          "high_value": true
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "broad",
+          "pass_b": "moderate",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://aircall.io",
+        "https://developer.aircall.io/api-references/",
+        "https://aircall.io/pricing/"
+      ],
+      "pass_b_sources": [
+        "https://developer.aircall.io/tutorials/basic-authentication/",
+        "https://developer.aircall.io/api-references/",
+        "https://aircall.io/pricing/"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 30,
+      "name": "Vonage",
+      "category": "Communications and Messaging",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_free",
+          "pass_b": "self_serve_trial",
+          "high_value": true
+        }
+      ],
+      "pass_a_sources": [
+        "https://developer.vonage.com",
+        "https://developer.vonage.com/en/getting-started/overview",
+        "https://developer.vonage.com/en/api"
+      ],
+      "pass_b_sources": [
+        "https://developer.vonage.com/en/getting-started/concepts/authentication",
+        "https://developer.vonage.com/en/mcp-server/conceptual-guides/introduction-to-vonage-mcp",
+        "https://api.support.vonage.com/hc/en-us/articles/212554438-What-are-the-limitations-of-a-trial-account"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 32,
+      "name": "Meta Ads",
+      "category": "Marketing, Ads, Email and Social",
+      "conflicts": [
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "official",
+          "pass_b": "community",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developers.facebook.com/docs/marketing-apis",
+        "https://developers.facebook.com/docs/marketing-api/overview",
+        "https://developers.facebook.com/docs/marketing-api/overview/authorization",
+        "https://www.facebook.com/business/news/meta-ads-ai-connectors"
+      ],
+      "pass_b_sources": [
+        "https://developers.facebook.com/docs/marketing-api/get-started/authentication/",
+        "https://developers.facebook.com/docs/features-reference/ads-management-standard-access/",
+        "https://github.com/pipeboard-co/meta-ads-mcp",
+        "https://github.com/mikusnuz/meta-ads-mcp"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 33,
+      "name": "LinkedIn Ads",
+      "category": "Marketing, Ads, Email and Social",
+      "conflicts": [
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "broad",
+          "pass_b": "moderate",
+          "high_value": false
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_with_friction",
+          "pass_b": "blocked",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "app_review_required",
+          "pass_b": "partner_gated",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://learn.microsoft.com/linkedin/marketing",
+        "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access",
+        "https://github.com/danielpopamd/linkedin-ads-mcp"
+      ],
+      "pass_b_sources": [
+        "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/marketing-tiers?view=li-lms-2025-11",
+        "https://developer.linkedin.com/product-catalog/marketing/advertising-api",
+        "https://github.com/danielpopamd/linkedin-ads-mcp"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 34,
+      "name": "GoHighLevel",
+      "category": "Marketing, Ads, Email and Social",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_trial",
+          "pass_b": "self_serve_free",
+          "high_value": true
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_with_friction",
+          "pass_b": "buildable_today",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "paid_plan_required",
+          "pass_b": "none",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://highlevel.stoplight.io",
+        "https://marketplace.gohighlevel.com/docs/",
+        "https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/index.html",
+        "https://marketplace.gohighlevel.com/docs/other/mcp/"
+      ],
+      "pass_b_sources": [
+        "https://marketplace.gohighlevel.com/docs/",
+        "https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/index.html",
+        "https://marketplace.gohighlevel.com/docs/other/mcp/",
+        "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-use-the-highlevel-mcp-server"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 37,
+      "name": "systeme.io",
+      "category": "Marketing, Ads, Email and Social",
+      "conflicts": [
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "narrow",
+          "pass_b": "moderate",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://systeme.io/",
+        "https://help.systeme.io/article/2329-how-to-use-systeme-io-public-api",
+        "https://developer.systeme.io/reference/api",
+        "https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io"
+      ],
+      "pass_b_sources": [
+        "https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io",
+        "https://help.systeme.io/article/2329-how-to-use-systeme-io-public-api",
+        "https://developer.systeme.io/reference/api",
+        "https://help.systeme.io/article/9489-how-to-use-systeme-ios-mcp"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 38,
+      "name": "Pinterest",
+      "category": "Marketing, Ads, Email and Social",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "partner_gated",
+          "pass_b": "admin_approval",
+          "high_value": true
+        }
+      ],
+      "pass_a_sources": [
+        "https://developers.pinterest.com/docs/getting-started/connect-app/",
+        "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+        "https://developers.pinterest.com/docs/api/v5/",
+        "https://medium.com/pinterest-engineering/building-an-mcp-ecosystem-at-pinterest-d881eb4c16f1"
+      ],
+      "pass_b_sources": [
+        "https://developers.pinterest.com/docs/getting-started/connect-app/",
+        "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+        "https://developers.pinterest.com/docs/api/v5/oauth-token/",
+        "https://zapier.com/mcp/pinterest"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 39,
+      "name": "Threads (Meta)",
+      "category": "Marketing, Ads, Email and Social",
+      "conflicts": [
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "moderate",
+          "pass_b": "narrow",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developers.facebook.com/docs/threads",
+        "https://developers.facebook.com/docs/threads/get-started/"
+      ],
+      "pass_b_sources": [
+        "https://developers.facebook.com/docs/threads/get-started/",
+        "https://developers.facebook.com/docs/threads/get-started/get-access-tokens-and-permissions/",
+        "https://github.com/quinnjr/threads-mcp"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 40,
+      "name": "SendGrid",
+      "category": "Marketing, Ads, Email and Social",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "bearer_token"
+          ],
+          "pass_b": [
+            "api_key"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+        "https://www.twilio.com/en-us/products/email-api/pricing",
+        "https://www.twilio.com/docs/sendgrid/api-reference",
+        "https://www.twilio.com/en-us/blog/developers/community/build-a-sendgrid-mcp-server-for-ai-email-workflows"
+      ],
+      "pass_b_sources": [
+        "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+        "https://www.twilio.com/docs/sendgrid/api-reference",
+        "https://www.twilio.com/docs/sendgrid/api-reference/api-keys/create-api-keys",
+        "https://github.com/Garoth/sendgrid-mcp"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 41,
+      "name": "Shopify",
+      "category": "Ecommerce",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "oauth2"
+          ],
+          "pass_b": [
+            "api_key",
+            "oauth2"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://shopify.dev",
+        "https://shopify.dev/docs/apps/build/authentication-authorization",
+        "https://help.shopify.com/en/partners/partner-program/getting-started",
+        "https://www.shopify.com/partners"
+      ],
+      "pass_b_sources": [
+        "https://shopify.dev/docs/apps/build/authentication-authorization",
+        "https://shopify.dev/docs/api/usage/authentication",
+        "https://shopify.dev/docs/apps/build/storefront-mcp",
+        "https://shopify.dev/docs/apps/build/ai-toolkit"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 42,
+      "name": "WooCommerce",
+      "category": "Ecommerce",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "basic"
+          ],
+          "pass_b": [
+            "api_key",
+            "basic",
+            "other"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "community",
+          "pass_b": "official",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://woocommerce.com/document/woocommerce-rest-api/",
+        "https://developer.woocommerce.com/docs/features/mcp/"
+      ],
+      "pass_b_sources": [
+        "https://developer.woocommerce.com/docs/apis/rest-api/",
+        "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+        "https://developer.woocommerce.com/docs/features/mcp/",
+        "https://github.com/woocommerce/qit-mcp"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 43,
+      "name": "BigCommerce",
+      "category": "Ecommerce",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_free",
+          "pass_b": "self_serve_trial",
+          "high_value": true
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_today",
+          "pass_b": "buildable_with_friction",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "none",
+          "pass_b": "paid_plan_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developer.bigcommerce.com",
+        "https://docs.bigcommerce.com/",
+        "https://developer.bigcommerce.com/docs/start/authentication",
+        "https://docs.bigcommerce.com/docs/start/authentication"
+      ],
+      "pass_b_sources": [
+        "https://developer.bigcommerce.com/docs/start/authentication",
+        "https://developer.bigcommerce.com/docs/start/authentication/api-accounts",
+        "https://www.bigcommerce.com/free-trial/",
+        "https://www.bigcommerce.com/pricing/"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 44,
+      "name": "Salesforce Commerce Cloud",
+      "category": "Ecommerce",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "oauth2"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "jwt",
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "community",
+          "pass_b": "official",
+          "high_value": false
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "blocked",
+          "pass_b": "buildable_with_friction",
+          "high_value": true
+        }
+      ],
+      "pass_a_sources": [
+        "https://developer.salesforce.com/docs/commerce",
+        "https://help.salesforce.com/s/articleView?id=000388949&language=en_US&type=1",
+        "https://help.salesforce.com/s/articleView?id=000393797&language=en_US&type=1",
+        "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-get-started-sandboxes.html"
+      ],
+      "pass_b_sources": [
+        "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+        "https://developer.salesforce.com/docs/commerce/commerce-api/guide/commerce-api-authentication.html",
+        "https://developer.salesforce.com/docs/commerce/commerce-api/overview",
+        "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/mcp-dx-intro.html"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 45,
+      "name": "Magento (Adobe Commerce)",
+      "category": "Ecommerce",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "pass_b": [
+            "api_key",
+            "bearer_token",
+            "oauth2",
+            "other"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_today",
+          "pass_b": "buildable_with_friction",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "none",
+          "pass_b": "paid_plan_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developer.adobe.com/commerce",
+        "https://developer.adobe.com/commerce/webapi/",
+        "https://developer.adobe.com/commerce/webapi/get-started/authentication/gs-authentication-token",
+        "https://developer.adobe.com/commerce/webapi/get-started/authentication/"
+      ],
+      "pass_b_sources": [
+        "https://developer.adobe.com/commerce/webapi/rest/",
+        "https://developer.adobe.com/commerce/webapi/get-started/authentication/",
+        "https://developer.adobe.com/commerce/webapi/rest/authentication/",
+        "https://developer.adobe.com/commerce/webapi/get-started/authentication/gs-authentication-token"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 47,
+      "name": "Ecwid",
+      "category": "Ecommerce",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "oauth2"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_free",
+          "pass_b": "paid_plan",
+          "high_value": true
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "moderate",
+          "pass_b": "broad",
+          "high_value": false
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_today",
+          "pass_b": "buildable_with_friction",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "none",
+          "pass_b": "paid_plan_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://api-docs.ecwid.com",
+        "https://docs.ecwid.com/",
+        "https://docs.ecwid.com/develop-apps/app-settings",
+        "https://docs.ecwid.com/api-reference"
+      ],
+      "pass_b_sources": [
+        "https://github.com/Ecwid/ecwid-api-docs/blob/master/includes/_authentication.md",
+        "https://api-docs.ecwid.com/reference/authentication-basics",
+        "https://docs.ecwid.com/",
+        "https://api-docs.ecwid.com/reference/access-ecwid-api"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 50,
+      "name": "fanbasis",
+      "category": "Ecommerce",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "admin_approval",
+          "pass_b": "self_serve_free",
+          "high_value": true
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_with_friction",
+          "pass_b": "buildable_today",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "admin_approval_required",
+          "pass_b": "none",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://fanbasis.com",
+        "https://apidocs.fan/",
+        "https://www.fanbasis.com/terms",
+        "https://zapier.com/mcp/fanbasis"
+      ],
+      "pass_b_sources": [
+        "https://apidocs.fan/",
+        "https://dev-docs.fanbasis.com/",
+        "https://www.fanbasis.com/",
+        "https://zapier.com/mcp/fanbasis"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 52,
+      "name": "SE Ranking",
+      "category": "Data, SEO and Scraping",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "paid_plan",
+          "pass_b": "self_serve_trial",
+          "high_value": true
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "broad",
+          "pass_b": "moderate",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://seranking.com/api.html",
+        "https://seranking.com/api/how-to-get-api/",
+        "https://seranking.com/api/integrations/mcp/"
+      ],
+      "pass_b_sources": [
+        "https://seranking.com/api/data/getting-started/",
+        "https://seranking.com/api/how-to-get-api/",
+        "https://seranking.com/api/integrations/mcp/",
+        "https://seranking.com/api/project/"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 53,
+      "name": "Ahrefs",
+      "category": "Data, SEO and Scraping",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key"
+          ],
+          "pass_b": [
+            "api_key",
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "moderate",
+          "pass_b": "broad",
+          "high_value": false
+        },
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "unclear",
+          "pass_b": "official",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://ahrefs.com/api",
+        "https://docs.ahrefs.com/",
+        "https://docs.ahrefs.com/en/api/docs/free-test-queries"
+      ],
+      "pass_b_sources": [
+        "https://docs.ahrefs.com/en/api/docs/introduction",
+        "https://docs.ahrefs.com/docs/ahrefs-connect/developers/oauth-guide",
+        "https://docs.ahrefs.com/en/api/docs/api-keys-creation-and-management",
+        "https://github.com/ahrefs/ahrefs-mcp-server"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 54,
+      "name": "MrScraper",
+      "category": "Data, SEO and Scraping",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "unclear",
+          "pass_b": "self_serve_free",
+          "high_value": true
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "narrow",
+          "pass_b": "moderate",
+          "high_value": false
+        },
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "official",
+          "pass_b": "none",
+          "high_value": false
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_with_friction",
+          "pass_b": "buildable_today",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "unclear",
+          "pass_b": "none",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://docs.mrscraper.com/",
+        "https://docs.mrscraper.com/docs/getting-started/quickstart",
+        "https://docs.mrscraper.com/docs/getting-started/mcp-server"
+      ],
+      "pass_b_sources": [
+        "https://docs.mrscraper.com/docs/features/activating-api",
+        "https://docs.mrscraper.com/docs/getting-started/overview",
+        "https://docs.mrscraper.com/docs/getting-started/quickstart",
+        "https://prospeo.io/s/mrscraper-pricing-reviews-pros-and-cons"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 55,
+      "name": "Apify",
+      "category": "Data, SEO and Scraping",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "bearer_token"
+          ],
+          "pass_b": [
+            "api_key",
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://docs.apify.com/",
+        "https://apify.com/pricing",
+        "https://apify.com/apify/web-scraper/api/mcp"
+      ],
+      "pass_b_sources": [
+        "https://docs.apify.com/platform/integrations/mcp",
+        "https://github.com/apify/apify-mcp-server",
+        "https://mcp.apify.com/",
+        "https://apify.com/pricing"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 57,
+      "name": "Bright Data",
+      "category": "Data, SEO and Scraping",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "bearer_token"
+          ],
+          "pass_b": [
+            "api_key"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://brightdata.com",
+        "https://docs.brightdata.com/api-reference/authentication",
+        "https://github.com/brightdata/brightdata-mcp",
+        "https://brightdata.com/ai/mcp-server"
+      ],
+      "pass_b_sources": [
+        "https://docs.brightdata.com/api-reference/authentication",
+        "https://docs.brightdata.com/mcp-server/overview",
+        "https://brightdata.com/ai/mcp-server",
+        "https://github.com/brightdata/brightdata-mcp"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 58,
+      "name": "Sherlock",
+      "category": "Data, SEO and Scraping",
+      "conflicts": [
+        {
+          "field": "api_surface.type",
+          "pass_a": "sdk_only",
+          "pass_b": "none_public",
+          "high_value": false
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "narrow",
+          "pass_b": "unclear",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://github.com/sherlock-project/sherlock",
+        "https://github.com/Burnsedia/sherlock-mcp"
+      ],
+      "pass_b_sources": [
+        "https://github.com/sherlock-project/sherlock",
+        "https://github.com/Burnsedia/sherlock-mcp"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 59,
+      "name": "Waterfall.io",
+      "category": "Data, SEO and Scraping",
+      "conflicts": [
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "moderate",
+          "pass_b": "narrow",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://waterfall.io",
+        "https://www.waterfall.io",
+        "https://docs.waterfall.io/v1/introduction"
+      ],
+      "pass_b_sources": [
+        "https://www.waterfall.io/",
+        "https://www.waterfall.io/pricing",
+        "https://docs.waterfall.to/waterfall-v1-1",
+        "https://apitracker.io/a/waterfall-to"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 60,
+      "name": "Clay",
+      "category": "Data, SEO and Scraping",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "oauth2"
+          ],
+          "pass_b": [
+            "api_key",
+            "other"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_free",
+          "pass_b": "paid_plan",
+          "high_value": true
+        },
+        {
+          "field": "api_surface.type",
+          "pass_a": "unclear",
+          "pass_b": "rest",
+          "high_value": false
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "unclear",
+          "pass_b": "narrow",
+          "high_value": false
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "restricted_scope",
+          "pass_b": "paid_plan_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://clay.com",
+        "https://clay.com/pricing",
+        "https://university.clay.com/docs/http-api-integration-overview",
+        "https://university.clay.com/docs/guide-find-clay-api-key"
+      ],
+      "pass_b_sources": [
+        "https://university.clay.com/docs/guide-find-clay-api-key",
+        "https://www.clay.com/pricing",
+        "https://university.clay.com/docs/using-clay-as-an-api",
+        "https://www.clay.com/mcp"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 61,
+      "name": "GitHub",
+      "category": "Developer, Infra and Data platforms",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "basic",
+            "bearer_token",
+            "oauth2",
+            "pat"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2",
+            "pat"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.type",
+          "pass_a": "rest+graphql",
+          "pass_b": "rest",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://docs.github.com/rest",
+        "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+        "https://github.com/github/github-mcp-server"
+      ],
+      "pass_b_sources": [
+        "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+        "https://docs.github.com/en/rest",
+        "https://github.com/github/github-mcp-server"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 62,
+      "name": "Vercel",
+      "category": "Developer, Infra and Data platforms",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "bearer_token",
+            "oauth2",
+            "pat"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://vercel.com/docs/rest-api",
+        "https://vercel.com/docs/rest-api/authentication/create-an-auth-token",
+        "https://vercel.com/docs/agent-resources/vercel-mcp"
+      ],
+      "pass_b_sources": [
+        "https://vercel.com/docs/rest-api/authentication/create-an-auth-token",
+        "https://vercel.com/docs/mcp",
+        "https://vercel.com/docs/agent-resources/vercel-mcp"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 65,
+      "name": "Supabase",
+      "category": "Developer, Infra and Data platforms",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "bearer_token",
+            "oauth2",
+            "pat"
+          ],
+          "pass_b": [
+            "api_key",
+            "bearer_token",
+            "jwt",
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "broad",
+          "pass_b": "moderate",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://supabase.com/docs",
+        "https://supabase.com/docs/reference/api/introduction",
+        "https://supabase.com/docs/guides/ai-tools/mcp"
+      ],
+      "pass_b_sources": [
+        "https://supabase.com/docs/guides/getting-started/api-keys",
+        "https://supabase.com/docs/reference/api/introduction",
+        "https://supabase.com/pricing",
+        "https://github.com/supabase/mcp"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 67,
+      "name": "Snowflake",
+      "category": "Developer, Infra and Data platforms",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "jwt",
+            "oauth2",
+            "pat"
+          ],
+          "pass_b": [
+            "jwt",
+            "oauth2",
+            "other",
+            "pat"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://docs.snowflake.com",
+        "https://docs.snowflake.com/en/developer-guide/sql-api/index",
+        "https://www.snowflake.com/en/snowflake-trial/",
+        "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp"
+      ],
+      "pass_b_sources": [
+        "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+        "https://docs.snowflake.com/en/user-guide/key-pair-auth",
+        "https://docs.snowflake.com/en/user-guide/oauth-custom",
+        "https://www.snowflake.com/en/snowflake-trial/"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 68,
+      "name": "MongoDB Atlas",
+      "category": "Developer, Infra and Data platforms",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "oauth2"
+          ],
+          "pass_b": [
+            "hmac_signature",
+            "oauth2",
+            "other"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://www.mongodb.com/docs/atlas/api",
+        "https://www.mongodb.com/docs/atlas/configure-api-access/",
+        "https://www.mongodb.com/docs/mcp-server/overview/",
+        "https://github.com/mongodb-js/mongodb-mcp-server"
+      ],
+      "pass_b_sources": [
+        "https://www.mongodb.com/docs/atlas/api/api-authentication/",
+        "https://www.mongodb.com/docs/atlas/configure-api-access/",
+        "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/",
+        "https://www.mongodb.com/docs/atlas/tutorial/deploy-free-tier-cluster/"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 69,
+      "name": "Datadog",
+      "category": "Developer, Infra and Data platforms",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key"
+          ],
+          "pass_b": [
+            "api_key",
+            "other"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://docs.datadoghq.com/api",
+        "https://docs.datadoghq.com/account_management/api-app-keys/",
+        "https://www.datadoghq.com/pricing/",
+        "https://docs.datadoghq.com/mcp_server/"
+      ],
+      "pass_b_sources": [
+        "https://docs.datadoghq.com/api/latest/authentication/",
+        "https://docs.datadoghq.com/account_management/api-app-keys/",
+        "https://docs.datadoghq.com/api/latest/",
+        "https://www.datadoghq.com/pricing/"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 70,
+      "name": "Sentry",
+      "category": "Developer, Infra and Data platforms",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "bearer_token",
+            "oauth2",
+            "pat"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2",
+            "pat"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://docs.sentry.io/api",
+        "https://docs.sentry.io/api/auth/",
+        "https://docs.sentry.io/pricing/",
+        "https://github.com/getsentry/sentry-mcp"
+      ],
+      "pass_b_sources": [
+        "https://docs.sentry.io/api/auth/",
+        "https://docs.sentry.io/api/guides/create-auth-token/",
+        "https://sentry.io/pricing/",
+        "https://mcp.sentry.dev/"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 71,
+      "name": "Notion",
+      "category": "Productivity and Project Management",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "bearer_token",
+            "oauth2",
+            "pat"
+          ],
+          "pass_b": [
+            "api_key",
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developers.notion.com",
+        "https://github.com/makenotion/notion-mcp-server",
+        "https://developers.notion.com/guides/mcp/get-started-with-mcp"
+      ],
+      "pass_b_sources": [
+        "https://developers.notion.com/reference/authentication",
+        "https://developers.notion.com/reference/intro",
+        "https://github.com/makenotion/notion-mcp-server",
+        "https://developers.notion.com/guides/mcp/overview"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 72,
+      "name": "Airtable",
+      "category": "Productivity and Project Management",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "oauth2",
+            "pat"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2",
+            "pat"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://airtable.com/developers",
+        "https://airtable.com/developers/web/api/introduction",
+        "https://airtable.com/developers/web/api/authentication",
+        "https://support.airtable.com/docs/using-the-airtable-mcp-server"
+      ],
+      "pass_b_sources": [
+        "https://support.airtable.com/docs/creating-personal-access-tokens",
+        "https://airtable.com/developers/web/api/authentication",
+        "https://airtable.com/developers/web/api/introduction",
+        "https://support.airtable.com/docs/using-the-airtable-mcp-server"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 73,
+      "name": "Linear",
+      "category": "Productivity and Project Management",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "oauth2"
+          ],
+          "pass_b": [
+            "api_key",
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developers.linear.app",
+        "https://linear.app/developers",
+        "https://linear.app/docs/mcp"
+      ],
+      "pass_b_sources": [
+        "https://linear.app/docs/api-and-webhooks",
+        "https://linear.app/developers/graphql",
+        "https://linear.app/docs/mcp",
+        "https://linear.app/developers/oauth-2-0-authentication"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 74,
+      "name": "Jira",
+      "category": "Productivity and Project Management",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "basic",
+            "jwt",
+            "oauth2"
+          ],
+          "pass_b": [
+            "api_key",
+            "basic",
+            "bearer_token",
+            "jwt",
+            "oauth2"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developer.atlassian.com",
+        "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+        "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+        "https://github.com/atlassian/atlassian-mcp-server"
+      ],
+      "pass_b_sources": [
+        "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+        "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+        "https://github.com/atlassian/atlassian-mcp-server",
+        "https://www.atlassian.com/blog/announcements/remote-mcp-server"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 75,
+      "name": "Asana",
+      "category": "Productivity and Project Management",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "oauth2",
+            "pat"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2",
+            "pat"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developers.asana.com",
+        "https://developers.asana.com/docs/quick-start",
+        "https://developers.asana.com/docs/mcp-server"
+      ],
+      "pass_b_sources": [
+        "https://developers.asana.com/docs/authentication",
+        "https://developers.asana.com/docs/personal-access-token",
+        "https://developers.asana.com/docs/mcp-server",
+        "https://developers.asana.com/docs/using-asanas-mcp-server"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 77,
+      "name": "ClickUp",
+      "category": "Productivity and Project Management",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "oauth2"
+          ],
+          "pass_b": [
+            "oauth2",
+            "pat"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developer.clickup.com/",
+        "https://developer.clickup.com/docs/authentication",
+        "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+      ],
+      "pass_b_sources": [
+        "https://developer.clickup.com/docs/authentication",
+        "https://developer.clickup.com/docs/apis-available-by-plan",
+        "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 78,
+      "name": "Coda",
+      "category": "Productivity and Project Management",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "bearer_token"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "moderate",
+          "pass_b": "broad",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://coda.io/developers",
+        "https://docs.superhuman.com/developers/apis/v1",
+        "https://coda.io/resources/guides/getting_started_with_coda_mcp"
+      ],
+      "pass_b_sources": [
+        "https://coda.io/developers",
+        "https://docs.superhuman.com/developers/apis/v1",
+        "https://coda.io/resources/guides/getting_started_with_coda_mcp",
+        "https://github.com/orellazri/coda-mcp"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 82,
+      "name": "Plaid",
+      "category": "Finance and Fintech",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key"
+          ],
+          "pass_b": [
+            "api_key",
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_free",
+          "pass_b": "self_serve_trial",
+          "high_value": true
+        },
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "official",
+          "pass_b": "unclear",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://plaid.com/docs",
+        "https://plaid.com/docs/api/",
+        "https://plaid.com/docs/resources/mcp/"
+      ],
+      "pass_b_sources": [
+        "https://plaid.com/docs/quickstart/",
+        "https://plaid.com/docs/api/",
+        "https://plaid.com/core-exchange/docs/production-access/",
+        "https://support.plaid.com/hc/en-us/articles/16110110883479-How-are-Sandbox-Production-Trial-plan-and-Limited-Production-different"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 83,
+      "name": "Binance",
+      "category": "Finance and Fintech",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "hmac_signature"
+          ],
+          "pass_b": [
+            "api_key",
+            "hmac_signature",
+            "oauth2"
+          ],
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://binance-docs.github.io",
+        "https://developers.binance.com/docs/binance-spot-api-docs/rest-api",
+        "https://github.com/TermiX-official/binance-mcp",
+        "https://www.pulsemcp.com/servers/tienan92it-binance"
+      ],
+      "pass_b_sources": [
+        "https://www.binance.com/en/support/faq/how-to-create-api-360002502072",
+        "https://developers.binance.com/docs/",
+        "https://developers.binance.com/docs/binance-pay/authentication",
+        "https://github.com/AnalyticAce/binance-mcp-server"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 84,
+      "name": "Paygent Connect",
+      "category": "Finance and Fintech",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "unclear"
+          ],
+          "pass_b": [
+            "other"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "access.type",
+          "pass_a": "unclear",
+          "pass_b": "partner_gated",
+          "high_value": true
+        },
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "unclear",
+          "pass_b": "none",
+          "high_value": false
+        },
+        {
+          "field": "integration_shape",
+          "pass_a": "no_surface",
+          "pass_b": "hosted_api_toolkit",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "unclear",
+          "pass_b": "partner_gated",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://docs.nmi.com/reference/getting-started",
+        "https://www.nmi.com/developers/sdks-apis/",
+        "https://documentation.ixopay.com/adapters/paygent"
+      ],
+      "pass_b_sources": [
+        "https://documentation.ixopay.com/adapters/paygent",
+        "https://www.paygent.co.jp/payment_service/connect/module_type/",
+        "https://www.paygent.co.jp/lp/payment_start.html",
+        "https://support.paygent.co.jp/"
+      ],
+      "pass_a_confidence": "low",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 85,
+      "name": "iPayX",
+      "category": "Finance and Fintech",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "bearer_token"
+          ],
+          "pass_b": [
+            "api_key",
+            "bearer_token",
+            "none"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_trial",
+          "pass_b": "self_serve_free",
+          "high_value": true
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_with_friction",
+          "pass_b": "buildable_today",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "paid_plan_required",
+          "pass_b": "none",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://ipayx.ai/docs",
+        "https://ipayx.ai",
+        "https://ipayx.ai/developers",
+        "https://ipayx.ai/pricing"
+      ],
+      "pass_b_sources": [
+        "https://github.com/iPAYX-Technologies/mcp-fx-audit",
+        "https://www.ipayx.ai/",
+        "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 88,
+      "name": "Brex",
+      "category": "Finance and Fintech",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2",
+            "pat"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "broad",
+          "pass_b": "moderate",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://developer.brex.com/",
+        "https://developer.brex.com/docs/authentication/",
+        "https://developer.brex.com/docs/mcp/"
+      ],
+      "pass_b_sources": [
+        "https://developer.brex.com/guides/authentication",
+        "https://developer.brex.com/docs/mcp",
+        "https://www.brex.com/journal/brex-mcp-connect-brex-to-ai-tools"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 89,
+      "name": "Ramp",
+      "category": "Finance and Fintech",
+      "conflicts": [
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "broad",
+          "pass_b": "moderate",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://docs.ramp.com/",
+        "https://docs.ramp.com/llms-api.txt",
+        "https://support.ramp.com/accessing-the-developer-api/",
+        "https://github.com/ramp-public/ramp-mcp"
+      ],
+      "pass_b_sources": [
+        "https://docs.ramp.com/developer-api/v1/authorization",
+        "https://support.ramp.com/hc/en-us/articles/46681939909907-Accessing-the-Developer-API",
+        "https://github.com/ramp-public/ramp_mcp",
+        "https://builders.ramp.com/post/ramp-mcp"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 90,
+      "name": "PitchBook",
+      "category": "Finance and Fintech",
+      "conflicts": [
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "none",
+          "pass_b": "official",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://pitchbook.com/",
+        "https://pitchbook.com/help/PitchBook-api",
+        "https://pitchbook.com/products/direct-access-data/api",
+        "https://documenter.getpostman.com/view/5190535/TzCV1iRc"
+      ],
+      "pass_b_sources": [
+        "https://pitchbook.com/products/direct-access-data/api",
+        "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+        "https://pitchbook.com/products/premium-connectors",
+        "https://pitchbook.com/media/press-releases/pitchbook-announces-new-essential-mcp-integration-with-perplexity-expanding-access-to-ai-powered-verifiable-market-intelligence"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 91,
+      "name": "NotebookLM",
+      "category": "AI, Research and Media-native",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "pass_b": [
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "enterprise_only",
+          "pass_b": "admin_approval_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://cloud.google.com/gemini",
+        "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview",
+        "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+        "https://github.com/PleasePrompto/notebooklm-mcp"
+      ],
+      "pass_b_sources": [
+        "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/set-up-notebooklm",
+        "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+        "https://github.com/roomi-fields/notebooklm-mcp",
+        "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/set-up-licensing"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 92,
+      "name": "Otter AI",
+      "category": "AI, Research and Media-native",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "oauth2"
+          ],
+          "pass_b": [
+            "bearer_token",
+            "oauth2"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_free",
+          "pass_b": "partner_gated",
+          "high_value": true
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "unclear",
+          "pass_b": "moderate",
+          "high_value": false
+        },
+        {
+          "field": "integration_shape",
+          "pass_a": "mcp_server",
+          "pass_b": "hosted_api_toolkit",
+          "high_value": true
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_today",
+          "pass_b": "blocked",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "none",
+          "pass_b": "enterprise_only",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://otter.ai/pricing",
+        "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp",
+        "https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server"
+      ],
+      "pass_b_sources": [
+        "https://otter.ai/pricing",
+        "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+        "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp",
+        "https://github.com/DarrenZal/otter-mcp"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 93,
+      "name": "Fathom",
+      "category": "AI, Research and Media-native",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "oauth2"
+          ],
+          "pass_b": [
+            "api_key"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "unclear",
+          "pass_b": "narrow",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://fathom.video",
+        "https://fathom.ai/",
+        "https://developers.fathom.ai/",
+        "https://developers.fathom.ai/quickstart"
+      ],
+      "pass_b_sources": [
+        "https://developers.fathom.ai/quickstart",
+        "https://developers.fathom.ai/",
+        "https://www.fathom.ai/pricing",
+        "https://developers.fathom.ai/mcp-docs"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 94,
+      "name": "Consensus",
+      "category": "AI, Research and Media-native",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "oauth2"
+          ],
+          "pass_b": [
+            "api_key"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "integration_shape",
+          "pass_a": "mcp_server",
+          "pass_b": "hosted_api_toolkit",
+          "high_value": true
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_with_friction",
+          "pass_b": "blocked",
+          "high_value": true
+        }
+      ],
+      "pass_a_sources": [
+        "https://docs.consensus.app/docs/mcp",
+        "https://consensus.app/home/api/",
+        "https://help.consensus.app/en/articles/10087865-subscription-plans",
+        "https://docs.consensus.app/reference/v1_quick_search"
+      ],
+      "pass_b_sources": [
+        "https://consensus.app/home/api/",
+        "https://docs.consensus.app/reference",
+        "https://docs.consensus.app/llms.txt",
+        "https://docs.consensus.app/docs/mcp"
+      ],
+      "pass_a_confidence": "medium",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 95,
+      "name": "Reducto",
+      "category": "AI, Research and Media-native",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "oauth2"
+          ],
+          "pass_b": [
+            "api_key",
+            "bearer_token"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.breadth",
+          "pass_a": "narrow",
+          "pass_b": "moderate",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://reducto.ai",
+        "https://docs.reducto.ai",
+        "https://docs.reducto.ai/quickstart",
+        "https://docs.reducto.ai/mcp-server"
+      ],
+      "pass_b_sources": [
+        "https://docs.reducto.ai/quickstart",
+        "https://reducto.ai/pricing",
+        "https://www.piwheels.org/project/mcp-server-reducto/",
+        "https://github.com/reductoai/claude-plugins"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 96,
+      "name": "Devin",
+      "category": "AI, Research and Media-native",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "bearer_token",
+            "pat"
+          ],
+          "pass_b": [
+            "api_key",
+            "bearer_token",
+            "pat"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "official",
+          "pass_b": "unclear",
+          "high_value": false
+        },
+        {
+          "field": "integration_shape",
+          "pass_a": "mcp_server",
+          "pass_b": "hosted_api_toolkit",
+          "high_value": true
+        }
+      ],
+      "pass_a_sources": [
+        "https://docs.devin.ai",
+        "https://docs.devin.ai/api-reference/overview",
+        "https://docs.devin.ai/work-with-devin/devin-mcp",
+        "https://docs.devin.ai/api-reference/authentication"
+      ],
+      "pass_b_sources": [
+        "https://docs.devin.ai/external-api/external-api",
+        "https://docs.devin.ai/api-reference/overview",
+        "https://docs.devin.ai/api-reference/personal-access-tokens",
+        "https://docs.devin.ai/api-reference/getting-started/enterprise-quickstart"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    },
+    {
+      "id": 99,
+      "name": "YouTube Transcript",
+      "category": "AI, Research and Media-native",
+      "conflicts": [
+        {
+          "field": "auth_methods",
+          "pass_a": [
+            "api_key",
+            "bearer_token",
+            "oauth2"
+          ],
+          "pass_b": [
+            "none"
+          ],
+          "high_value": false
+        },
+        {
+          "field": "api_surface.type",
+          "pass_a": "rest",
+          "pass_b": "sdk_only",
+          "high_value": false
+        },
+        {
+          "field": "api_surface.existing_mcp",
+          "pass_a": "official",
+          "pass_b": "community",
+          "high_value": false
+        },
+        {
+          "field": "integration_shape",
+          "pass_a": "hosted_api_toolkit",
+          "pass_b": "cli_or_oss_skill",
+          "high_value": true
+        }
+      ],
+      "pass_a_sources": [
+        "https://transcriptapi.com",
+        "https://transcriptapi.com/docs",
+        "http://transcriptapi.com/docs/",
+        "https://transcriptapi.com/docs/mcp/"
+      ],
+      "pass_b_sources": [
+        "https://github.com/jdepoix/youtube-transcript-api",
+        "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript",
+        "https://pypi.org/project/youtube-transcript-api/"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "medium"
+    },
+    {
+      "id": 100,
+      "name": "Grain",
+      "category": "AI, Research and Media-native",
+      "conflicts": [
+        {
+          "field": "access.type",
+          "pass_a": "self_serve_free",
+          "pass_b": "paid_plan",
+          "high_value": true
+        },
+        {
+          "field": "buildability.verdict",
+          "pass_a": "buildable_today",
+          "pass_b": "buildable_with_friction",
+          "high_value": true
+        },
+        {
+          "field": "buildability.blocker",
+          "pass_a": "none",
+          "pass_b": "paid_plan_required",
+          "high_value": false
+        }
+      ],
+      "pass_a_sources": [
+        "https://grain.com",
+        "https://grain.com/integrations",
+        "https://developers.grain.com/mcp",
+        "https://developers.grain.com/docs/authentication"
+      ],
+      "pass_b_sources": [
+        "https://developers.grain.com/",
+        "https://docs.grain.inc",
+        "https://docs.grain.inc/api-overview",
+        "https://grain.com/pricing"
+      ],
+      "pass_a_confidence": "high",
+      "pass_b_confidence": "high"
+    }
+  ]
+}
